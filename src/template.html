@@ -32,9 +32,10 @@
   .side-btns button.on { background:var(--hit); color:#fff; border-color:var(--hit); }
   .side-btns button small { display:block; font-size:.7rem; color:var(--muted); }
   .side-btns button.on small { color:#dbe7ff; }
+  .side-col { display:flex; flex-direction:column; gap:3px; }
+  .side-label { font-size:.7rem; color:var(--muted); text-align:center; text-transform:uppercase; letter-spacing:.05em; }
   .centre { flex:1 1 520px; min-width:0; border:1px solid var(--line); border-radius:8px; padding:10px; }
-  .search-pair { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  @media (max-width:900px) { .search-pair { grid-template-columns:1fr; } }
+  .search-pair { display:grid; grid-template-columns:1fr; gap:10px; }
   .slotbox { min-width:0; }
   .slot-title { font-size:.9rem; font-weight:600; margin-bottom:4px; }
   .members { font-size:.8rem; color:var(--muted); line-height:1.5; margin-top:4px; }
@@ -92,7 +93,12 @@
 <section>
   <h2>2. Co-occurrence</h2>
   <div class="pivot-row">
-    <div class="side-btns" id="btns-left"></div>
+    <div class="side-col">
+      <div class="side-label">words</div>
+      <div class="side-btns" id="btns-left-words"></div>
+      <div class="side-label">groups</div>
+      <div class="side-btns" id="btns-left-groups"></div>
+    </div>
     <div class="centre">
       <div class="search-pair">
         <div class="slotbox">
@@ -110,14 +116,19 @@
       <div class="summary" id="p-summary"></div>
       <div style="margin-top:8px"><button id="p-clear">Clear selection</button></div>
     </div>
-    <div class="side-btns" id="btns-right"></div>
+    <div class="side-col">
+      <div class="side-label">words</div>
+      <div class="side-btns" id="btns-right-words"></div>
+      <div class="side-label">groups</div>
+      <div class="side-btns" id="btns-right-groups"></div>
+    </div>
   </div>
   <div class="slot-panel" id="panel"></div>
 </section>
 
 <section id="occ-section">
   <h2>3. Attestations</h2>
-  <div class="note" id="occ-head">Click a word in one of the slots to see where it occurs at that distance.</div>
+  <div class="note" id="occ-head">Select a form or a group to see its attestations here; click a word in a slot panel to see where it occurs at that distance.</div>
   <div id="occ-list"></div>
   <div id="occ-more"></div>
 </section>
@@ -145,10 +156,12 @@ function isPivotTok(v, remap, pivot) {
   return pivot.forms.has(v) || pivot.groups.has(remap[v]);
 }
 function pivotSize(pivot) { return pivot.forms.size + pivot.groups.size; }
-// Counts, for every canonical word at each distance before (L) and after (R) a pivot token.
+// Counts, for every neighbour at each distance before (L) and after (R) a pivot token.
+// Each distance holds two maps: 'words' counts base forms individually, 'groups' counts
+// only tokens that belong to a group, by group id.
 function computeCooc(texts, remap, pivot, textOk) {
   const L = [], R = [];
-  for (let d = 0; d < MAXD; d++) { L.push(new Map()); R.push(new Map()); }
+  for (let d = 0; d < MAXD; d++) { L.push({ words: new Map(), groups: new Map() }); R.push({ words: new Map(), groups: new Map() }); }
   let pivotOcc = 0;
   if (!pivotSize(pivot)) return { pivotOcc, L, R };
   for (const t of texts) {
@@ -158,16 +171,27 @@ function computeCooc(texts, remap, pivot, textOk) {
       if (!isPivotTok(a[i], remap, pivot)) continue;
       pivotOcc++;
       for (let d = 1; d <= MAXD; d++) {
-        if (i - d >= 0) { const w = remap[a[i - d]], m = L[d - 1]; m.set(w, (m.get(w) || 0) + 1); }
-        if (i + d < n) { const w = remap[a[i + d]], m = R[d - 1]; m.set(w, (m.get(w) || 0) + 1); }
+        if (i - d >= 0) {
+          const v = a[i - d], cell = L[d - 1];
+          cell.words.set(v, (cell.words.get(v) || 0) + 1);
+          const g = remap[v];
+          if (g !== v) cell.groups.set(g, (cell.groups.get(g) || 0) + 1);
+        }
+        if (i + d < n) {
+          const v = a[i + d], cell = R[d - 1];
+          cell.words.set(v, (cell.words.get(v) || 0) + 1);
+          const g = remap[v];
+          if (g !== v) cell.groups.set(g, (cell.groups.get(g) || 0) + 1);
+        }
       }
     }
   }
   return { pivotOcc, L, R };
 }
 // Every place where word nb occurs at distance d before (side 'L') or after (side 'R') a pivot token.
+// mode 'words' matches base form nb; mode 'groups' matches group id nb (tokens inside a group only).
 // Returns [textIndex, pivotPosition, neighbourPosition].
-function findOcc(texts, remap, pivot, side, d, nb, textOk, limit) {
+function findOcc(texts, remap, pivot, side, d, nb, textOk, limit, mode) {
   const out = [];
   for (let ti = 0; ti < texts.length; ti++) {
     const t = texts[ti];
@@ -177,8 +201,29 @@ function findOcc(texts, remap, pivot, side, d, nb, textOk, limit) {
       if (!isPivotTok(a[i], remap, pivot)) continue;
       const j = side === 'L' ? i - d : i + d;
       if (j < 0 || j >= n) continue;
-      if (remap[a[j]] === nb) {
+      if (mode === 'groups') {
+        const g = remap[a[j]];
+        if (g !== a[j] && g === nb) { out.push([ti, i, j]); if (out.length >= limit) return out; }
+      } else if (a[j] === nb) {
         out.push([ti, i, j]);
+        if (out.length >= limit) return out;
+      }
+    }
+  }
+  return out;
+}
+// Every place where a pivot token itself occurs (the selection's own attestations).
+// Returns [textIndex, pivotPosition].
+function findPivotOcc(texts, remap, pivot, textOk, limit) {
+  const out = [];
+  if (!pivotSize(pivot)) return out;
+  for (let ti = 0; ti < texts.length; ti++) {
+    const t = texts[ti];
+    if (!textOk(t)) continue;
+    const a = t.t;
+    for (let i = 0; i < a.length; i++) {
+      if (isPivotTok(a[i], remap, pivot)) {
+        out.push([ti, i]);
         if (out.length >= limit) return out;
       }
     }
@@ -267,7 +312,7 @@ function renderFilters() {
   buildFilter({ list: 'genre-list', search: 'genre-search', summary: 'genre-summary', items: DATA.genres, counts: GENRE_COUNTS, sel: genreSel });
   buildFilter({ list: 'date-list', search: 'date-search', summary: 'date-summary', items: DATA.dates, counts: DATE_COUNTS, sel: dateSel });
 }
-function onFilter() { renderFilters(); refresh(); if (OCC.side) renderOccPage(); }
+function onFilter() { renderFilters(); refresh(); }
 document.getElementById('genre-search').addEventListener('input', renderFilters);
 document.getElementById('date-search').addEventListener('input', renderFilters);
 document.getElementById('genre-all').addEventListener('click', () => { DATA.genres.forEach((_, i) => genreSel.add(i)); onFilter(); });
@@ -278,8 +323,8 @@ document.getElementById('date-none').addEventListener('click', () => { dateSel.c
 // ----- selection: forms and groups kept apart -----
 let FORMS = [];     // base ids
 let GROUPSEL = [];  // group ids
-let OCC = { side: null, d: 0, nb: null, limit: 100 };
-let ACTIVE = null;  // {side, d} of the open slot panel
+let OCC = { side: null, d: 0, nb: null, mode: null, limit: 100 };
+let ACTIVE = null;  // {side, d, mode} of the open slot panel
 let CURRENT = null; // last computeCooc result
 function pivot() { return { forms: new Set(FORMS), groups: new Set(GROUPSEL) }; }
 
@@ -320,7 +365,7 @@ const renderFormPicker = attachPicker('f-search', 'f-dropdown', q => {
     if (q && !((g && norm(g).includes(q)) || norm(tr).includes(q))) continue;
     out.push({ id: i, label: formLabel(i), right: `${fmt(BASE_TOTAL[i])} tok.` });
   }
-  out.sort((a, b) => BASE_TOTAL[b.id] - BASE_TOTAL[a.id]);
+  out.sort((a, b) => COLL.compare(a.label, b.label));
   return out;
 }, i => addForm(i));
 
@@ -334,7 +379,7 @@ const renderGroupPicker = attachPicker('g-search', 'g-dropdown', q => {
     out.push({ id: g.id, label: groupLabel(g), right: `${fmt(groupTotal(g))} tok.`,
                sub: g.members.map(m => formLabel(m)).join('  ·  ') });
   }
-  out.sort((a, b) => groupTotal(GROUP_BY_ID.get(b.id)) - groupTotal(GROUP_BY_ID.get(a.id)));
+  out.sort((a, b) => COLL.compare(a.label, b.label));
   return out;
 }, gid => addGroup(gid));
 
@@ -368,30 +413,34 @@ function renderChips() {
   });
 }
 
-// buttons: 5 positions before (left) and after (right) the selection
+// buttons: 5 positions before (left) and after (right) the selection,
+// in two rows: single words and groups
 function buildButtons() {
-  for (const side of ['L', 'R']) {
-    const box = document.getElementById(side === 'L' ? 'btns-left' : 'btns-right');
-    box.innerHTML = '';
-    const ds = side === 'L' ? [5, 4, 3, 2, 1] : [1, 2, 3, 4, 5];
-    for (const d of ds) {
-      const b = document.createElement('button');
-      b.dataset.side = side; b.dataset.d = d;
-      b.innerHTML = `${side === 'L' ? '−' : '+'}${d}<small class="cnt">–</small>`;
-      b.addEventListener('click', () => {
-        ACTIVE = (ACTIVE && ACTIVE.side === side && ACTIVE.d === d) ? null : { side, d };
-        renderButtons(); renderPanel();
-      });
-      box.appendChild(b);
+  for (const mode of ['words', 'groups']) {
+    for (const side of ['L', 'R']) {
+      const box = document.getElementById(`btns-${side === 'L' ? 'left' : 'right'}-${mode}`);
+      box.innerHTML = '';
+      const ds = side === 'L' ? [5, 4, 3, 2, 1] : [1, 2, 3, 4, 5];
+      for (const d of ds) {
+        const b = document.createElement('button');
+        b.dataset.side = side; b.dataset.d = d; b.dataset.mode = mode;
+        b.innerHTML = `${side === 'L' ? '−' : '+'}${d}<small class="cnt">–</small>`;
+        b.addEventListener('click', () => {
+          ACTIVE = (ACTIVE && ACTIVE.side === side && ACTIVE.d === d && ACTIVE.mode === mode) ? null : { side, d, mode };
+          renderButtons(); renderPanel();
+        });
+        box.appendChild(b);
+      }
     }
   }
 }
 function renderButtons() {
   document.querySelectorAll('.side-btns button').forEach(b => {
-    const side = b.dataset.side, d = +b.dataset.d;
-    b.classList.toggle('on', !!ACTIVE && ACTIVE.side === side && ACTIVE.d === d);
-    const map = CURRENT ? (side === 'L' ? CURRENT.L : CURRENT.R)[d - 1] : null;
-    b.querySelector('.cnt').textContent = map ? `${fmt(map.size)} words` : '–';
+    const side = b.dataset.side, d = +b.dataset.d, mode = b.dataset.mode;
+    b.classList.toggle('on', !!ACTIVE && ACTIVE.side === side && ACTIVE.d === d && ACTIVE.mode === mode);
+    const cell = CURRENT ? (side === 'L' ? CURRENT.L : CURRENT.R)[d - 1] : null;
+    const map = cell ? cell[mode] : null;
+    b.querySelector('.cnt').textContent = map ? `${fmt(map.size)} ${mode}` : '–';
   });
 }
 
@@ -401,14 +450,15 @@ function renderPanel() {
   panel.innerHTML = '';
   if (!ACTIVE) {
     const e = document.createElement('div'); e.className = 'empty';
-    e.textContent = pivotSize(pivot()) ? 'Click one of the buttons on either side to list the words at that distance.' : 'Select a form or a group first.';
+    e.textContent = pivotSize(pivot()) ? 'Click one of the buttons on either side to list the words or groups at that distance.' : 'Select a form or a group first.';
     panel.appendChild(e); return;
   }
-  const { side, d } = ACTIVE;
-  const map = CURRENT ? (side === 'L' ? CURRENT.L : CURRENT.R)[d - 1] : new Map();
+  const { side, d, mode } = ACTIVE;
+  const cell = CURRENT ? (side === 'L' ? CURRENT.L : CURRENT.R)[d - 1] : null;
+  const map = cell ? cell[mode] : new Map();
   const head = document.createElement('div'); head.className = 'panel-head';
   const total = [...map.values()].reduce((s, x) => s + x, 0);
-  head.textContent = `${side === 'L' ? '−' : '+'}${d}: ${side === 'L' ? 'before' : 'after'} the selection · ${fmt(map.size)} words · ${fmt(total)} occurrences`;
+  head.textContent = `${side === 'L' ? '−' : '+'}${d}: ${side === 'L' ? 'before' : 'after'} the selection · ${mode === 'groups' ? 'groups only' : 'single words only'} · ${fmt(map.size)} ${mode} · ${fmt(total)} occurrences`;
   panel.appendChild(head);
   const list = document.createElement('div'); list.className = 'slot-list';
   const rows = [...map.entries()].sort((a, b) => b[1] - a[1] || COLL.compare(labelOf(a[0]), labelOf(b[0])));
@@ -417,7 +467,7 @@ function renderPanel() {
     const a = document.createElement('span'); a.textContent = labelOf(w);
     const b = document.createElement('span'); b.className = 'c'; b.textContent = fmt(c);
     row.append(a, b);
-    row.addEventListener('click', () => openOcc(side, d, w));
+    row.addEventListener('click', () => openOcc(side, d, w, mode));
     list.appendChild(row);
   }
   if (!rows.length) { const e = document.createElement('div'); e.className = 'empty'; e.textContent = 'No words at this distance in the current filter.'; list.appendChild(e); }
@@ -434,17 +484,41 @@ function refresh() {
     ? `${fmt(CURRENT.pivotOcc)} occurrences of the selection in the current filter`
     : 'Choose a form or a group to start.';
   renderFormPicker(); renderGroupPicker();
+  updateOcc();
 }
 document.getElementById('p-clear').addEventListener('click', () => {
-  FORMS = []; GROUPSEL = []; ACTIVE = null; OCC = { side: null };
-  refresh(); clearOcc();
+  FORMS = []; GROUPSEL = []; ACTIVE = null; OCC = { side: null, limit: 100 };
+  refresh();
 });
 
 // attestations
 function clearOcc() {
-  document.getElementById('occ-head').textContent = 'Click a word in a slot panel to see where it occurs at that distance.';
+  document.getElementById('occ-head').textContent = 'Select a form or a group to see its attestations here; click a word in a slot panel to see where it occurs at that distance.';
   document.getElementById('occ-list').innerHTML = '';
   document.getElementById('occ-more').innerHTML = '';
+}
+// what to show in section 3: a co-occurring word's places, else the selection's own places
+function updateOcc() {
+  if (OCC.side) renderOccPage();
+  else if (pivotSize(pivot())) renderPivotOcc();
+  else clearOcc();
+}
+function renderPivotOcc() {
+  const limit = OCC.limit || 100;
+  const hits = findPivotOcc(DATA.texts, REMAP, pivot(), textOk, limit);
+  const sel = [...FORMS.map(formLabel), ...GROUPSEL.map(g => groupLabel(GROUP_BY_ID.get(g)))].join(' / ');
+  document.getElementById('occ-head').textContent =
+    `${sel} — ${fmt(hits.length)}${hits.length >= limit ? '+' : ''} occurrence(s) in the current filter`;
+  const list = document.getElementById('occ-list');
+  list.innerHTML = '';
+  for (const [ti, p] of hits) list.appendChild(renderContext(DATA.texts[ti], p, p));
+  const more = document.getElementById('occ-more');
+  more.innerHTML = '';
+  if (hits.length >= limit) {
+    const b = document.createElement('button'); b.textContent = `Show more (${fmt(limit)} shown)`;
+    b.addEventListener('click', () => { OCC.limit = limit + 100; renderPivotOcc(); });
+    more.appendChild(b);
+  }
 }
 function renderContext(t, p, q) {
   const starts = t.s;
@@ -470,18 +544,19 @@ function renderContext(t, p, q) {
   }
   return frag;
 }
-function openOcc(side, d, nb) {
-  OCC = { side, d, nb, limit: 100 };
-  const map = CURRENT ? (side === 'L' ? CURRENT.L : CURRENT.R)[d - 1] : new Map();
+function openOcc(side, d, nb, mode) {
+  OCC = { side, d, nb, mode, limit: 100 };
+  const cell = CURRENT ? (side === 'L' ? CURRENT.L : CURRENT.R)[d - 1] : null;
+  const map = cell ? cell[mode] : new Map();
   const count = map.get(nb) || 0;
   const sel = [...FORMS.map(formLabel), ...GROUPSEL.map(g => groupLabel(GROUP_BY_ID.get(g)))].join(' / ');
   document.getElementById('occ-head').textContent =
-    `${labelOf(nb)} — ${fmt(count)} occurrence(s), ${d} position(s) ${side === 'L' ? 'before' : 'after'} ${sel}`;
+    `${labelOf(nb)} — ${fmt(count)} occurrence(s), ${d} position(s) ${side === 'L' ? 'before' : 'after'} ${sel} (${mode === 'groups' ? 'groups' : 'words'})`;
   renderOccPage();
 }
 function renderOccPage() {
-  const { side, d, nb, limit } = OCC;
-  const hits = findOcc(DATA.texts, REMAP, pivot(), side, d, nb, textOk, limit);
+  const { side, d, nb, mode, limit } = OCC;
+  const hits = findOcc(DATA.texts, REMAP, pivot(), side, d, nb, textOk, limit, mode);
   const list = document.getElementById('occ-list');
   list.innerHTML = '';
   for (const [ti, p, q] of hits) list.appendChild(renderContext(DATA.texts[ti], p, q));
