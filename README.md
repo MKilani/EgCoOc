@@ -6,10 +6,10 @@ Live page: `https://<your-github-user>.github.io/LEgyptian_Cooccurrence/` (after
 
 ## What the page does
 
-- **Selection:** pick one or more words or word groups in the centre. Several can be selected at once, and counts combine across them.
-- **Slots:** the left column shows distances 5 to 1 before the selection (nearest to the centre at the bottom), and the right column shows distances 1 to 5 after. Each slot lists its words as `transliteration : translation` with their counts, most frequent first. The first 15 are visible and the rest are reached by scrolling.
-- **Attestations:** clicking a word lists the places where it occurs at that distance. Each place is shown as the sentence(s) involved, with the transliteration (the two words highlighted) and the French translation.
-- **Filters:** genre (from `$Genre` in the metadata) and date (from `$Date`), both applied to the counts and the attestations.
+- **Selection:** two search slots sit in the centre. The **Forms** slot lists single forms only, so a form inside a group can be selected on its own. The **Groups** slot lists groups; each group shows the forms it contains, so you can see what it covers before you pick it. Several forms and groups can be selected together, and their counts combine.
+- **Slots:** the five positions before the selection (−5 to −1) and the five after it (+1 to +5) are buttons on the same row as the selection. Clicking a button opens its list below the row: the top 15 words, with the rest reached by scrolling. Each word appears as `transliteration : translation` with its count.
+- **Attestations:** clicking a word in a list shows each place it occurs at that distance, with the sentence transliteration (the two words highlighted) and the French translation.
+- **Filters:** genre (from `$Genre` in the metadata) and date (from `$Date`), applied to the counts and the attestations.
 
 ## Method
 
