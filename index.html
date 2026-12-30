@@ -528,7 +528,11 @@ function renderContext(t, p, q) {
     const start = starts[s], end = s + 1 < starts.length ? starts[s + 1] : t.t.length;
     const block = document.createElement('div'); block.className = 'block';
     const meta = document.createElement('div'); meta.className = 'meta';
-    meta.textContent = `${t.n} · sentence ${s + 1}`;
+    const nameLine = document.createElement('div');
+    nameLine.textContent = `${t.n} · sentence ${s + 1}`;
+    const gdLine = document.createElement('div');
+    gdLine.textContent = `${DATA.genres[t.g]} · ${DATA.dates[t.d]}`;
+    meta.append(nameLine, gdLine);
     const tr = document.createElement('div'); tr.className = 'tr';
     tr.textContent = t.tr[s] || '';
     const tl = document.createElement('div'); tl.className = 'tl';

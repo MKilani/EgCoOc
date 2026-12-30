@@ -8,6 +8,7 @@ Versions follow semantic versioning. The version lives in `VERSION` and is shown
 - Selecting a form or group immediately lists its own attestations in section 3, even before a co-occurring word is picked.
 - The Groups search slot sits under the Forms slot (was: side by side).
 - Co-occurrence buttons are split into two rows, `words` and `groups`, each with −5…−1 on the left and +1…+5 on the right. The words row counts single forms individually; the groups row counts only tokens that belong to a group, by group.
+- Each attestation now shows the genre and period (date) on a line under the text name.
 
 ## 0.2.0
 
