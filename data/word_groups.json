@@ -1,0 +1,6746 @@
+{
+  "groups": [
+    {
+      "name": "hand_2",
+      "members": [
+        [
+          "bras",
+          "ḏnḥ"
+        ]
+      ]
+    },
+    {
+      "name": "hand_3",
+      "members": [
+        [
+          "bras",
+          "gbꜣ"
+        ],
+        [
+          "bras",
+          "gbꜣ.wy"
+        ]
+      ]
+    },
+    {
+      "name": "hand_4",
+      "members": [
+        [
+          "bras",
+          "ꜥ"
+        ],
+        [
+          "bras",
+          "ꜥ.w"
+        ],
+        [
+          "bras",
+          "ꜥ.wy"
+        ]
+      ]
+    },
+    {
+      "name": "hand_5",
+      "members": [
+        [
+          "paume de la main",
+          "kp"
+        ],
+        [
+          "paume de la main",
+          "kp.w"
+        ]
+      ]
+    },
+    {
+      "name": "head_1",
+      "members": [
+        [
+          "tête",
+          "ḏꜣḏꜣ"
+        ],
+        [
+          "tête",
+          "ḏꜣḏꜣ.w"
+        ]
+      ]
+    },
+    {
+      "name": "head_2",
+      "members": [
+        [
+          "tête",
+          "tbn"
+        ],
+        [
+          "tête ; devant",
+          "tbn.t"
+        ]
+      ]
+    },
+    {
+      "name": "head_3",
+      "members": [
+        [
+          "tête, début",
+          "tp.t"
+        ],
+        [
+          "tête, solution",
+          "tp"
+        ],
+        [
+          "tête, solution",
+          "tp.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_1",
+      "concept": "I",
+      "variants": [
+        {
+          "stem": "j",
+          "forms": [
+            [
+              "je",
+              "j"
+            ]
+          ]
+        },
+        {
+          "stem": "jnk",
+          "forms": [
+            [
+              "je",
+              "jnk"
+            ]
+          ]
+        },
+        {
+          "stem": "tw",
+          "forms": [
+            [
+              "moi",
+              "tw.j"
+            ],
+            [
+              "je (P1)",
+              "twj"
+            ]
+          ]
+        },
+        {
+          "stem": "w",
+          "forms": [
+            [
+              "je",
+              "wj"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "je",
+          "j"
+        ],
+        [
+          "je",
+          "jnk"
+        ],
+        [
+          "moi",
+          "tw.j"
+        ],
+        [
+          "je (P1)",
+          "twj"
+        ],
+        [
+          "je",
+          "wj"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_2",
+      "concept": "you (thou)",
+      "variants": [
+        {
+          "stem": "k",
+          "forms": [
+            [
+              "tu",
+              "k"
+            ]
+          ]
+        },
+        {
+          "stem": "mntk",
+          "forms": [
+            [
+              "tu",
+              "mntk"
+            ]
+          ]
+        },
+        {
+          "stem": "mntṯ",
+          "forms": [
+            [
+              "tu",
+              "mntṯ"
+            ]
+          ]
+        },
+        {
+          "stem": "ṯ",
+          "forms": [
+            [
+              "tu (suff. fém.)",
+              "ṯ"
+            ]
+          ]
+        },
+        {
+          "stem": "tw",
+          "forms": [
+            [
+              "tu",
+              "tw"
+            ]
+          ]
+        },
+        {
+          "stem": "twk",
+          "forms": [
+            [
+              "tu (P1)",
+              "twk"
+            ],
+            [
+              "toi",
+              "twk"
+            ]
+          ]
+        },
+        {
+          "stem": "twt",
+          "forms": [
+            [
+              "tu",
+              "twt"
+            ]
+          ]
+        },
+        {
+          "stem": "twṯ",
+          "forms": [
+            [
+              "tu (P1)",
+              "twṯ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "tu",
+          "k"
+        ],
+        [
+          "tu",
+          "mntk"
+        ],
+        [
+          "tu",
+          "mntṯ"
+        ],
+        [
+          "tu (suff. fém.)",
+          "ṯ"
+        ],
+        [
+          "tu",
+          "tw"
+        ],
+        [
+          "tu (P1)",
+          "twk"
+        ],
+        [
+          "toi",
+          "twk"
+        ],
+        [
+          "tu",
+          "twt"
+        ],
+        [
+          "tu (P1)",
+          "twṯ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_3",
+      "concept": "we",
+      "variants": [
+        {
+          "stem": "jn",
+          "forms": [
+            [
+              "nous",
+              "jnn"
+            ]
+          ]
+        },
+        {
+          "stem": "n",
+          "forms": [
+            [
+              "nous (suff.)",
+              "n"
+            ],
+            [
+              "nous (pr. dep.)",
+              "n"
+            ]
+          ]
+        },
+        {
+          "stem": "twn",
+          "forms": [
+            [
+              "nous (P1)",
+              "twn"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "nous",
+          "jnn"
+        ],
+        [
+          "nous (suff.)",
+          "n"
+        ],
+        [
+          "nous (pr. dep.)",
+          "n"
+        ],
+        [
+          "nous (P1)",
+          "twn"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_4",
+      "concept": "this",
+      "variants": [
+        {
+          "stem": "n",
+          "forms": [
+            [
+              "celui-ci, celle-ci, ceci",
+              "nn"
+            ]
+          ]
+        },
+        {
+          "stem": "tꜣ",
+          "forms": [
+            [
+              "cette",
+              "tꜣy"
+            ]
+          ]
+        },
+        {
+          "stem": "tn",
+          "forms": [
+            [
+              "cette",
+              "tn"
+            ]
+          ]
+        },
+        {
+          "stem": "tw",
+          "forms": [
+            [
+              "cette",
+              "tw"
+            ],
+            [
+              "cette",
+              "twy"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "celui-ci, celle-ci, ceci",
+          "nn"
+        ],
+        [
+          "cette",
+          "tꜣy"
+        ],
+        [
+          "cette",
+          "tn"
+        ],
+        [
+          "cette",
+          "tw"
+        ],
+        [
+          "cette",
+          "twy"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_5",
+      "concept": "that",
+      "variants": [
+        {
+          "stem": "nf",
+          "forms": [
+            [
+              "celui-là, celle-là, cela",
+              "nf"
+            ]
+          ]
+        },
+        {
+          "stem": "nw",
+          "forms": [
+            [
+              "cela",
+              "nw"
+            ]
+          ]
+        },
+        {
+          "stem": "pꜣw",
+          "forms": [
+            [
+              "cela",
+              "pꜣw"
+            ]
+          ]
+        },
+        {
+          "stem": "tw-n",
+          "forms": [
+            [
+              "celui-là",
+              "tw-nn"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "celui-là, celle-là, cela",
+          "nf"
+        ],
+        [
+          "cela",
+          "nw"
+        ],
+        [
+          "cela",
+          "pꜣw"
+        ],
+        [
+          "celui-là",
+          "tw-nn"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_6",
+      "concept": "who",
+      "variants": [
+        {
+          "stem": "nt",
+          "forms": [
+            [
+              "qui",
+              "ntt"
+            ],
+            [
+              "qui",
+              "nty"
+            ]
+          ]
+        },
+        {
+          "stem": "nty-jw",
+          "forms": [
+            [
+              "qui",
+              "nty-jw"
+            ]
+          ]
+        },
+        {
+          "stem": "ntyw",
+          "forms": [
+            [
+              "qui",
+              "ntyw"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "qui",
+          "ntt"
+        ],
+        [
+          "qui",
+          "nty"
+        ],
+        [
+          "qui",
+          "nty-jw"
+        ],
+        [
+          "qui",
+          "ntyw"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_7",
+      "concept": "what",
+      "variants": [
+        {
+          "stem": "jḫ",
+          "forms": [
+            [
+              "quoi",
+              "jḫ"
+            ]
+          ]
+        },
+        {
+          "stem": "m",
+          "forms": [
+            [
+              "quoi",
+              "m"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "quoi",
+          "jḫ"
+        ],
+        [
+          "quoi",
+          "m"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_8",
+      "concept": "not",
+      "variants": [
+        {
+          "stem": "n",
+          "forms": [
+            [
+              "non",
+              "n"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "non",
+          "n"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_9",
+      "concept": "all",
+      "variants": [
+        {
+          "stem": "ḥr-nb",
+          "forms": [
+            [
+              "tous",
+              "ḥr-nb"
+            ],
+            [
+              "tous",
+              "ḥr-nb.w"
+            ],
+            [
+              "tous",
+              "ḥr-nb.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "nb",
+          "forms": [
+            [
+              "tout",
+              "nb"
+            ],
+            [
+              "tout",
+              "nb.t"
+            ],
+            [
+              "tout",
+              "nb.w"
+            ],
+            [
+              "tout",
+              "nb.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "tm",
+          "forms": [
+            [
+              "tout",
+              "tm"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "tous",
+          "ḥr-nb"
+        ],
+        [
+          "tous",
+          "ḥr-nb.w"
+        ],
+        [
+          "tous",
+          "ḥr-nb.wt"
+        ],
+        [
+          "tout",
+          "nb"
+        ],
+        [
+          "tout",
+          "nb.t"
+        ],
+        [
+          "tout",
+          "nb.w"
+        ],
+        [
+          "tout",
+          "nb.wt"
+        ],
+        [
+          "tout",
+          "tm"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_10",
+      "concept": "many",
+      "variants": [
+        {
+          "stem": "ꜥšꜣ",
+          "forms": [
+            [
+              "nombreux",
+              "ꜥšꜣ"
+            ],
+            [
+              "nombreux",
+              "ꜥšꜣ.t"
+            ],
+            [
+              "nombreux",
+              "ꜥšꜣ.w"
+            ],
+            [
+              "nombreux",
+              "ꜥšꜣ.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳnw",
+          "forms": [
+            [
+              "beaucoup",
+              "ḳnw"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "nombreux",
+          "ꜥšꜣ"
+        ],
+        [
+          "nombreux",
+          "ꜥšꜣ.t"
+        ],
+        [
+          "nombreux",
+          "ꜥšꜣ.w"
+        ],
+        [
+          "nombreux",
+          "ꜥšꜣ.wt"
+        ],
+        [
+          "beaucoup",
+          "ḳnw"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_11",
+      "concept": "one",
+      "variants": [
+        {
+          "stem": "wꜥ",
+          "forms": [
+            [
+              "un",
+              "wꜥ"
+            ],
+            [
+              "un",
+              "wꜥ.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "un",
+          "wꜥ"
+        ],
+        [
+          "un",
+          "wꜥ.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_12",
+      "concept": "two",
+      "variants": [
+        {
+          "stem": "2",
+          "forms": [
+            [
+              "2",
+              "2"
+            ]
+          ]
+        },
+        {
+          "stem": "2/3",
+          "forms": [
+            [
+              "2/3",
+              "2/3"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "2",
+          "2"
+        ],
+        [
+          "2/3",
+          "2/3"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_13",
+      "concept": "big",
+      "variants": [
+        {
+          "stem": "ꜥꜣ",
+          "forms": [
+            [
+              "grand",
+              "ꜥꜣ"
+            ],
+            [
+              "grand",
+              "ꜥꜣ.t"
+            ],
+            [
+              "grand",
+              "ꜥꜣ.ty"
+            ],
+            [
+              "grand",
+              "ꜥꜣ.w"
+            ],
+            [
+              "grand",
+              "ꜥꜣ.wt"
+            ],
+            [
+              "grand",
+              "ꜥꜣy.w"
+            ]
+          ]
+        },
+        {
+          "stem": "wr",
+          "forms": [
+            [
+              "grand",
+              "wr"
+            ],
+            [
+              "grande",
+              "wr"
+            ],
+            [
+              "grand",
+              "wr.t"
+            ],
+            [
+              "grande",
+              "wr.t"
+            ],
+            [
+              "grand",
+              "wr.ty"
+            ],
+            [
+              "grande",
+              "wr.ty"
+            ],
+            [
+              "grand",
+              "wr.w"
+            ],
+            [
+              "grand",
+              "wr.wt"
+            ],
+            [
+              "grand",
+              "wr.wy"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "grand",
+          "ꜥꜣ"
+        ],
+        [
+          "grand",
+          "ꜥꜣ.t"
+        ],
+        [
+          "grand",
+          "ꜥꜣ.ty"
+        ],
+        [
+          "grand",
+          "ꜥꜣ.w"
+        ],
+        [
+          "grand",
+          "ꜥꜣ.wt"
+        ],
+        [
+          "grand",
+          "ꜥꜣy.w"
+        ],
+        [
+          "grand",
+          "wr"
+        ],
+        [
+          "grande",
+          "wr"
+        ],
+        [
+          "grand",
+          "wr.t"
+        ],
+        [
+          "grande",
+          "wr.t"
+        ],
+        [
+          "grand",
+          "wr.ty"
+        ],
+        [
+          "grande",
+          "wr.ty"
+        ],
+        [
+          "grand",
+          "wr.w"
+        ],
+        [
+          "grand",
+          "wr.wt"
+        ],
+        [
+          "grand",
+          "wr.wy"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_14",
+      "concept": "long",
+      "variants": [
+        {
+          "stem": "ꜣw",
+          "forms": [
+            [
+              "longueur",
+              "ꜣw"
+            ],
+            [
+              "longueur, laps de temps",
+              "ꜣw.t"
+            ],
+            [
+              "longueur, laps de temps",
+              "ꜣw.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "longueur",
+          "ꜣw"
+        ],
+        [
+          "longueur, laps de temps",
+          "ꜣw.t"
+        ],
+        [
+          "longueur, laps de temps",
+          "ꜣw.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_15",
+      "concept": "small",
+      "variants": [
+        {
+          "stem": "kt",
+          "forms": [
+            [
+              "petit",
+              "ktt"
+            ]
+          ]
+        },
+        {
+          "stem": "nḏs",
+          "forms": [
+            [
+              "petit",
+              "nḏs"
+            ],
+            [
+              "petit",
+              "nḏs.t"
+            ],
+            [
+              "petit",
+              "nḏs.w"
+            ],
+            [
+              "petit",
+              "nḏs.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "šr",
+          "forms": [
+            [
+              "petit",
+              "šrj"
+            ],
+            [
+              "petit",
+              "šrj.t"
+            ],
+            [
+              "petit",
+              "šrj.ty"
+            ],
+            [
+              "petit",
+              "šrj.w"
+            ],
+            [
+              "petit",
+              "šrj.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "petit",
+          "ktt"
+        ],
+        [
+          "petit",
+          "nḏs"
+        ],
+        [
+          "petit",
+          "nḏs.t"
+        ],
+        [
+          "petit",
+          "nḏs.w"
+        ],
+        [
+          "petit",
+          "nḏs.wt"
+        ],
+        [
+          "petit",
+          "šrj"
+        ],
+        [
+          "petit",
+          "šrj.t"
+        ],
+        [
+          "petit",
+          "šrj.ty"
+        ],
+        [
+          "petit",
+          "šrj.w"
+        ],
+        [
+          "petit",
+          "šrj.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_16",
+      "concept": "woman",
+      "variants": [
+        {
+          "stem": "ḥm",
+          "forms": [
+            [
+              "femme, épouse",
+              "ḥm.t"
+            ],
+            [
+              "femme, épouse",
+              "ḥm.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "rmṯ",
+          "forms": [
+            [
+              "femme",
+              "rmṯ.t"
+            ],
+            [
+              "femme",
+              "rmṯ.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "s",
+          "forms": [
+            [
+              "femme",
+              "s.t"
+            ],
+            [
+              "femme, épouse",
+              "s.t-ḥm.t"
+            ],
+            [
+              "femme, épouse",
+              "s.t-ḥm.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "femme, épouse",
+          "ḥm.t"
+        ],
+        [
+          "femme, épouse",
+          "ḥm.wt"
+        ],
+        [
+          "femme",
+          "rmṯ.t"
+        ],
+        [
+          "femme",
+          "rmṯ.wt"
+        ],
+        [
+          "femme",
+          "s.t"
+        ],
+        [
+          "femme, épouse",
+          "s.t-ḥm.t"
+        ],
+        [
+          "femme, épouse",
+          "s.t-ḥm.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_17",
+      "concept": "man",
+      "variants": [
+        {
+          "stem": "rmṯ",
+          "forms": [
+            [
+              "homme",
+              "rmṯ"
+            ],
+            [
+              "homme",
+              "rmṯ.w"
+            ]
+          ]
+        },
+        {
+          "stem": "s",
+          "forms": [
+            [
+              "homme",
+              "s"
+            ],
+            [
+              "homme",
+              "s.w"
+            ]
+          ]
+        },
+        {
+          "stem": "ṯꜣ",
+          "forms": [
+            [
+              "homme",
+              "ṯꜣy"
+            ],
+            [
+              "homme",
+              "ṯꜣy.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "homme",
+          "rmṯ"
+        ],
+        [
+          "homme",
+          "rmṯ.w"
+        ],
+        [
+          "homme",
+          "s"
+        ],
+        [
+          "homme",
+          "s.w"
+        ],
+        [
+          "homme",
+          "ṯꜣy"
+        ],
+        [
+          "homme",
+          "ṯꜣy.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_18",
+      "concept": "person",
+      "variants": [
+        {
+          "stem": "tp",
+          "forms": [
+            [
+              "personne",
+              "tp.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "personne",
+          "tp.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_19",
+      "concept": "fish",
+      "variants": [
+        {
+          "stem": "ꜥš",
+          "forms": [
+            [
+              "poisson",
+              "ꜥš"
+            ]
+          ]
+        },
+        {
+          "stem": "btjn",
+          "forms": [
+            [
+              "poisson",
+              "btjn.w"
+            ]
+          ]
+        },
+        {
+          "stem": "dp",
+          "forms": [
+            [
+              "poisson",
+              "dp"
+            ]
+          ]
+        },
+        {
+          "stem": "rmw",
+          "forms": [
+            [
+              "poisson",
+              "rmw"
+            ],
+            [
+              "poisson",
+              "rmw.w"
+            ]
+          ]
+        },
+        {
+          "stem": "rš",
+          "forms": [
+            [
+              "poisson",
+              "rš.t"
+            ]
+          ]
+        },
+        {
+          "stem": "sd-ḥwt",
+          "forms": [
+            [
+              "poisson",
+              "sd-ḥwty"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "poisson",
+          "ꜥš"
+        ],
+        [
+          "poisson",
+          "btjn.w"
+        ],
+        [
+          "poisson",
+          "dp"
+        ],
+        [
+          "poisson",
+          "rmw"
+        ],
+        [
+          "poisson",
+          "rmw.w"
+        ],
+        [
+          "poisson",
+          "rš.t"
+        ],
+        [
+          "poisson",
+          "sd-ḥwty"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_20",
+      "concept": "bird",
+      "variants": [
+        {
+          "stem": "ꜥb",
+          "forms": [
+            [
+              "oiseau",
+              "ꜥb"
+            ]
+          ]
+        },
+        {
+          "stem": "ꜥḫ",
+          "forms": [
+            [
+              "oiseau",
+              "ꜥḫy"
+            ],
+            [
+              "oiseau",
+              "ꜥḫy.t"
+            ],
+            [
+              "oiseau",
+              "ꜥḫy.w"
+            ]
+          ]
+        },
+        {
+          "stem": "ꜣpd",
+          "forms": [
+            [
+              "oiseau",
+              "ꜣpd"
+            ],
+            [
+              "oiseau",
+              "ꜣpd.w"
+            ],
+            [
+              "oiseau",
+              "ꜣpdw.w"
+            ]
+          ]
+        },
+        {
+          "stem": "drt",
+          "forms": [
+            [
+              "oiseau",
+              "drt"
+            ]
+          ]
+        },
+        {
+          "stem": "jrtḏr",
+          "forms": [
+            [
+              "oiseau",
+              "jrtḏr"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳ",
+          "forms": [
+            [
+              "oiseau",
+              "ḳy.w"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳn",
+          "forms": [
+            [
+              "oiseau",
+              "ḳnj.w"
+            ]
+          ]
+        },
+        {
+          "stem": "msr",
+          "forms": [
+            [
+              "oiseau",
+              "msr.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "oiseau",
+          "ꜥb"
+        ],
+        [
+          "oiseau",
+          "ꜥḫy"
+        ],
+        [
+          "oiseau",
+          "ꜥḫy.t"
+        ],
+        [
+          "oiseau",
+          "ꜥḫy.w"
+        ],
+        [
+          "oiseau",
+          "ꜣpd"
+        ],
+        [
+          "oiseau",
+          "ꜣpd.w"
+        ],
+        [
+          "oiseau",
+          "ꜣpdw.w"
+        ],
+        [
+          "oiseau",
+          "drt"
+        ],
+        [
+          "oiseau",
+          "jrtḏr"
+        ],
+        [
+          "oiseau",
+          "ḳnj.w"
+        ],
+        [
+          "oiseau",
+          "ḳy.w"
+        ],
+        [
+          "oiseau",
+          "msr.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_21",
+      "concept": "dog",
+      "variants": [
+        {
+          "stem": "jw",
+          "forms": [
+            [
+              "chien",
+              "jw"
+            ],
+            [
+              "chien",
+              "jw.w"
+            ]
+          ]
+        },
+        {
+          "stem": "jwjw",
+          "forms": [
+            [
+              "chien",
+              "jwjw"
+            ],
+            [
+              "chien",
+              "jwjw.w"
+            ]
+          ]
+        },
+        {
+          "stem": "ṯsm",
+          "forms": [
+            [
+              "chien",
+              "ṯsm"
+            ],
+            [
+              "chien",
+              "ṯsm.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "chien",
+          "jw"
+        ],
+        [
+          "chien",
+          "jw.w"
+        ],
+        [
+          "chien",
+          "jwjw"
+        ],
+        [
+          "chien",
+          "jwjw.w"
+        ],
+        [
+          "chien",
+          "ṯsm"
+        ],
+        [
+          "chien",
+          "ṯsm.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_22",
+      "concept": "louse",
+      "variants": [],
+      "members": []
+    },
+    {
+      "name": "CONCEPT_23",
+      "concept": "tree",
+      "variants": [
+        {
+          "stem": "bk",
+          "forms": [
+            [
+              "arbre",
+              "bkj"
+            ]
+          ]
+        },
+        {
+          "stem": "br",
+          "forms": [
+            [
+              "bois",
+              "brry"
+            ],
+            [
+              "bois",
+              "brry.w"
+            ]
+          ]
+        },
+        {
+          "stem": "ḫt",
+          "forms": [
+            [
+              "bois",
+              "ḫt"
+            ],
+            [
+              "bois",
+              "ḫt.w"
+            ],
+            [
+              "bois",
+              "ḫt.wy"
+            ]
+          ]
+        },
+        {
+          "stem": "Isḏ",
+          "forms": [
+            [
+              "arbre",
+              "Isḏ"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳ",
+          "forms": [
+            [
+              "arbre",
+              "ḳḳ"
+            ]
+          ]
+        },
+        {
+          "stem": "ksb",
+          "forms": [
+            [
+              "arbre",
+              "ksb.t"
+            ]
+          ]
+        },
+        {
+          "stem": "mnḳ",
+          "forms": [
+            [
+              "arbre",
+              "mnḳ"
+            ]
+          ]
+        },
+        {
+          "stem": "mnw",
+          "forms": [
+            [
+              "arbre",
+              "mnw"
+            ],
+            [
+              "arbre",
+              "mnw.w"
+            ]
+          ]
+        },
+        {
+          "stem": "mynyḫs",
+          "forms": [
+            [
+              "bois",
+              "mynyḫs.w"
+            ]
+          ]
+        },
+        {
+          "stem": "šꜣ",
+          "forms": [
+            [
+              "arbre",
+              "šꜣ"
+            ]
+          ]
+        },
+        {
+          "stem": "sẖr",
+          "forms": [
+            [
+              "bois",
+              "sẖr"
+            ],
+            [
+              "bois",
+              "sẖr.w"
+            ]
+          ]
+        },
+        {
+          "stem": "šn",
+          "forms": [
+            [
+              "arbre",
+              "šn"
+            ],
+            [
+              "arbre",
+              "šn.w"
+            ]
+          ]
+        },
+        {
+          "stem": "šny-wšꜥ",
+          "forms": [
+            [
+              "arbre (dans la mythologie)",
+              "šny-wšꜥ"
+            ]
+          ]
+        },
+        {
+          "stem": "ṯg",
+          "forms": [
+            [
+              "bois (?)",
+              "ṯg"
+            ],
+            [
+              "bois (?)",
+              "ṯg.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "arbre",
+          "bkj"
+        ],
+        [
+          "bois",
+          "brry"
+        ],
+        [
+          "bois",
+          "brry.w"
+        ],
+        [
+          "bois",
+          "ḫt"
+        ],
+        [
+          "bois",
+          "ḫt.w"
+        ],
+        [
+          "bois",
+          "ḫt.wy"
+        ],
+        [
+          "arbre",
+          "Isḏ"
+        ],
+        [
+          "arbre",
+          "ḳḳ"
+        ],
+        [
+          "arbre",
+          "ksb.t"
+        ],
+        [
+          "arbre",
+          "mnḳ"
+        ],
+        [
+          "arbre",
+          "mnw"
+        ],
+        [
+          "arbre",
+          "mnw.w"
+        ],
+        [
+          "bois",
+          "mynyḫs.w"
+        ],
+        [
+          "arbre",
+          "šꜣ"
+        ],
+        [
+          "bois",
+          "sẖr"
+        ],
+        [
+          "bois",
+          "sẖr.w"
+        ],
+        [
+          "arbre",
+          "šn"
+        ],
+        [
+          "arbre",
+          "šn.w"
+        ],
+        [
+          "arbre (dans la mythologie)",
+          "šny-wšꜥ"
+        ],
+        [
+          "bois (?)",
+          "ṯg"
+        ],
+        [
+          "bois (?)",
+          "ṯg.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_24",
+      "concept": "seed",
+      "variants": [
+        {
+          "stem": "gmw",
+          "forms": [
+            [
+              "graine, céréale",
+              "gmw"
+            ]
+          ]
+        },
+        {
+          "stem": "m",
+          "forms": [
+            [
+              "semence (de l'homme); fils (métaphore)",
+              "my"
+            ]
+          ]
+        },
+        {
+          "stem": "mjm",
+          "forms": [
+            [
+              "graine",
+              "mjmj.w"
+            ]
+          ]
+        },
+        {
+          "stem": "mtw",
+          "forms": [
+            [
+              "semence, poison",
+              "mtw.t"
+            ],
+            [
+              "semence, poison",
+              "mtw.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "mym",
+          "forms": [
+            [
+              "graine",
+              "mymy"
+            ]
+          ]
+        },
+        {
+          "stem": "pr",
+          "forms": [
+            [
+              "semence, fruit",
+              "pr.t"
+            ],
+            [
+              "semence, fruit",
+              "pr.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "graine, céréale",
+          "gmw"
+        ],
+        [
+          "graine",
+          "mjmj.w"
+        ],
+        [
+          "semence, poison",
+          "mtw.t"
+        ],
+        [
+          "semence, poison",
+          "mtw.wt"
+        ],
+        [
+          "semence (de l'homme); fils (métaphore)",
+          "my"
+        ],
+        [
+          "graine",
+          "mymy"
+        ],
+        [
+          "semence, fruit",
+          "pr.t"
+        ],
+        [
+          "semence, fruit",
+          "pr.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_25",
+      "concept": "leaf",
+      "variants": [
+        {
+          "stem": "gꜣb",
+          "forms": [
+            [
+              "feuille (d'une plante)",
+              "gꜣb.t"
+            ],
+            [
+              "feuille (d'une plante)",
+              "gꜣb.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳ",
+          "forms": [
+            [
+              "feuille",
+              "ḳḳj"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "feuille (d'une plante)",
+          "gꜣb.t"
+        ],
+        [
+          "feuille (d'une plante)",
+          "gꜣb.wt"
+        ],
+        [
+          "feuille",
+          "ḳḳj"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_26",
+      "concept": "root",
+      "variants": [
+        {
+          "stem": "mn",
+          "forms": [
+            [
+              "racine",
+              "mn.wt"
+            ],
+            [
+              "racine",
+              "mny.t"
+            ],
+            [
+              "racine",
+              "mny.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "racine",
+          "mn.wt"
+        ],
+        [
+          "racine",
+          "mny.t"
+        ],
+        [
+          "racine",
+          "mny.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_27",
+      "concept": "bark",
+      "variants": [],
+      "members": []
+    },
+    {
+      "name": "CONCEPT_28",
+      "concept": "skin",
+      "variants": [
+        {
+          "stem": "ḫꜣw",
+          "forms": [
+            [
+              "peau",
+              "ḫꜣw"
+            ]
+          ]
+        },
+        {
+          "stem": "ẖn",
+          "forms": [
+            [
+              "peau",
+              "ẖn.t"
+            ],
+            [
+              "peau",
+              "ẖn.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "jm",
+          "forms": [
+            [
+              "peau",
+              "jmm"
+            ]
+          ]
+        },
+        {
+          "stem": "jnm",
+          "forms": [
+            [
+              "peau",
+              "jnm"
+            ],
+            [
+              "peau",
+              "jnm.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "peau",
+          "ḫꜣw"
+        ],
+        [
+          "peau",
+          "ẖn.t"
+        ],
+        [
+          "peau",
+          "ẖn.wt"
+        ],
+        [
+          "peau",
+          "jmm"
+        ],
+        [
+          "peau",
+          "jnm"
+        ],
+        [
+          "peau",
+          "jnm.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_29",
+      "concept": "flesh",
+      "variants": [
+        {
+          "stem": "ḥꜥ",
+          "forms": [
+            [
+              "chair, corps",
+              "ḥꜥ"
+            ],
+            [
+              "chair, corps",
+              "ḥꜥ.w"
+            ]
+          ]
+        },
+        {
+          "stem": "jwf",
+          "forms": [
+            [
+              "chair, viande",
+              "jwf"
+            ],
+            [
+              "chair, viande",
+              "jwf.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "chair, corps",
+          "ḥꜥ"
+        ],
+        [
+          "chair, corps",
+          "ḥꜥ.w"
+        ],
+        [
+          "chair, viande",
+          "jwf"
+        ],
+        [
+          "chair, viande",
+          "jwf.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_30",
+      "concept": "blood",
+      "variants": [
+        {
+          "stem": "snf",
+          "forms": [
+            [
+              "sang",
+              "snf"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "sang",
+          "snf"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_31",
+      "concept": "bone",
+      "variants": [
+        {
+          "stem": "ḳs",
+          "forms": [
+            [
+              "os",
+              "ḳs"
+            ],
+            [
+              "os",
+              "ḳs.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "os",
+          "ḳs"
+        ],
+        [
+          "os",
+          "ḳs.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_32",
+      "concept": "grease",
+      "variants": [
+        {
+          "stem": "ꜥḏ",
+          "forms": [
+            [
+              "graisse",
+              "ꜥḏ"
+            ]
+          ]
+        },
+        {
+          "stem": "ḏdꜣ",
+          "forms": [
+            [
+              "graisse",
+              "ḏdꜣ"
+            ]
+          ]
+        },
+        {
+          "stem": "gnnw",
+          "forms": [
+            [
+              "graisse",
+              "gnnw"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳn",
+          "forms": [
+            [
+              "graisse",
+              "ḳn.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "graisse",
+          "ꜥḏ"
+        ],
+        [
+          "graisse",
+          "ḏdꜣ"
+        ],
+        [
+          "graisse",
+          "gnnw"
+        ],
+        [
+          "graisse",
+          "ḳn.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_33",
+      "concept": "egg",
+      "variants": [
+        {
+          "stem": "swḥ",
+          "forms": [
+            [
+              "oeuf",
+              "swḥ.t"
+            ],
+            [
+              "oeuf",
+              "swḥ.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "oeuf",
+          "swḥ.t"
+        ],
+        [
+          "oeuf",
+          "swḥ.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_34",
+      "concept": "horn",
+      "variants": [
+        {
+          "stem": "ꜥb",
+          "forms": [
+            [
+              "corne",
+              "ꜥb"
+            ],
+            [
+              "corne",
+              "ꜥb.w"
+            ],
+            [
+              "corne",
+              "ꜥb.wy"
+            ]
+          ]
+        },
+        {
+          "stem": "db",
+          "forms": [
+            [
+              "corne",
+              "db"
+            ],
+            [
+              "corne",
+              "db.w"
+            ]
+          ]
+        },
+        {
+          "stem": "ḥnw",
+          "forms": [
+            [
+              "corne",
+              "ḥnw.t"
+            ]
+          ]
+        },
+        {
+          "stem": "wp",
+          "forms": [
+            [
+              "corne",
+              "wp.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "corne",
+          "ꜥb"
+        ],
+        [
+          "corne",
+          "ꜥb.w"
+        ],
+        [
+          "corne",
+          "ꜥb.wy"
+        ],
+        [
+          "corne",
+          "db"
+        ],
+        [
+          "corne",
+          "db.w"
+        ],
+        [
+          "corne",
+          "ḥnw.t"
+        ],
+        [
+          "corne",
+          "wp.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_35",
+      "concept": "tail",
+      "variants": [
+        {
+          "stem": "ḫbs",
+          "forms": [
+            [
+              "queue",
+              "ḫbs.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "sḏ",
+          "forms": [
+            [
+              "queue",
+              "sd"
+            ],
+            [
+              "queue",
+              "sḏ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "queue",
+          "ḫbs.wt"
+        ],
+        [
+          "queue",
+          "sd"
+        ],
+        [
+          "queue",
+          "sḏ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_36",
+      "concept": "feather",
+      "variants": [
+        {
+          "stem": "mḥ",
+          "forms": [
+            [
+              "plume",
+              "mḥ.t"
+            ],
+            [
+              "plume",
+              "mḥy.t"
+            ],
+            [
+              "plume",
+              "mḥy.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "šw",
+          "forms": [
+            [
+              "plume",
+              "šw.t"
+            ],
+            [
+              "plume",
+              "šw.ty"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "plume",
+          "mḥ.t"
+        ],
+        [
+          "plume",
+          "mḥy.t"
+        ],
+        [
+          "plume",
+          "mḥy.wt"
+        ],
+        [
+          "plume",
+          "šw.t"
+        ],
+        [
+          "plume",
+          "šw.ty"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_37",
+      "concept": "hair",
+      "variants": [
+        {
+          "stem": "šn",
+          "forms": [
+            [
+              "cheveux",
+              "šny"
+            ],
+            [
+              "cheveux",
+              "šny.w"
+            ]
+          ]
+        },
+        {
+          "stem": "sr",
+          "forms": [
+            [
+              "cheveux, perruque",
+              "sr"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "cheveux",
+          "šny"
+        ],
+        [
+          "cheveux",
+          "šny.w"
+        ],
+        [
+          "cheveux, perruque",
+          "sr"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_38",
+      "concept": "head",
+      "variants": [],
+      "members": []
+    },
+    {
+      "name": "CONCEPT_39",
+      "concept": "ear",
+      "variants": [
+        {
+          "stem": "ꜥnḫ",
+          "forms": [
+            [
+              "oreille",
+              "ꜥnḫ"
+            ],
+            [
+              "oreille",
+              "ꜥnḫ.w"
+            ],
+            [
+              "oreille",
+              "ꜥnḫ.wy"
+            ]
+          ]
+        },
+        {
+          "stem": "msḏr",
+          "forms": [
+            [
+              "oreille",
+              "msḏr"
+            ],
+            [
+              "oreille",
+              "msḏr.t"
+            ],
+            [
+              "oreille",
+              "msḏr.w"
+            ],
+            [
+              "oreille",
+              "msḏr.wt"
+            ],
+            [
+              "oreille",
+              "msḏr.wy"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "oreille",
+          "ꜥnḫ"
+        ],
+        [
+          "oreille",
+          "ꜥnḫ.w"
+        ],
+        [
+          "oreille",
+          "ꜥnḫ.wy"
+        ],
+        [
+          "oreille",
+          "msḏr"
+        ],
+        [
+          "oreille",
+          "msḏr.t"
+        ],
+        [
+          "oreille",
+          "msḏr.w"
+        ],
+        [
+          "oreille",
+          "msḏr.wt"
+        ],
+        [
+          "oreille",
+          "msḏr.wy"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_40",
+      "concept": "eye",
+      "variants": [
+        {
+          "stem": "br",
+          "forms": [
+            [
+              "oeil",
+              "br"
+            ]
+          ]
+        },
+        {
+          "stem": "jr",
+          "forms": [
+            [
+              "oeil",
+              "jr.t"
+            ],
+            [
+              "oeil",
+              "jr.ty"
+            ],
+            [
+              "oeil",
+              "jr.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "oeil",
+          "br"
+        ],
+        [
+          "oeil",
+          "jr.t"
+        ],
+        [
+          "oeil",
+          "jr.ty"
+        ],
+        [
+          "oeil",
+          "jr.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_41",
+      "concept": "nose",
+      "variants": [
+        {
+          "stem": "fnḏ",
+          "forms": [
+            [
+              "nez",
+              "fnḏ"
+            ],
+            [
+              "nez",
+              "fnḏ.w"
+            ]
+          ]
+        },
+        {
+          "stem": "šr",
+          "forms": [
+            [
+              "nez",
+              "šr.t"
+            ],
+            [
+              "nez",
+              "šr.wt"
+            ],
+            [
+              "nez",
+              "šr.wy"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "nez",
+          "fnḏ"
+        ],
+        [
+          "nez",
+          "fnḏ.w"
+        ],
+        [
+          "nez",
+          "šr.t"
+        ],
+        [
+          "nez",
+          "šr.wt"
+        ],
+        [
+          "nez",
+          "šr.wy"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_42",
+      "concept": "mouth",
+      "variants": [
+        {
+          "stem": "rꜣ",
+          "forms": [
+            [
+              "bouche, entrée",
+              "rꜣ"
+            ],
+            [
+              "bouche, entréediscours, formule",
+              "rꜣ"
+            ],
+            [
+              "bouche, entrée",
+              "rꜣ.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "bouche, entrée",
+          "rꜣ"
+        ],
+        [
+          "bouche, entréediscours, formule",
+          "rꜣ"
+        ],
+        [
+          "bouche, entrée",
+          "rꜣ.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_43",
+      "concept": "tooth",
+      "variants": [
+        {
+          "stem": "ḫnr",
+          "forms": [
+            [
+              "dent",
+              "ḫnr"
+            ]
+          ]
+        },
+        {
+          "stem": "jbḥ",
+          "forms": [
+            [
+              "dent",
+              "jbḥ"
+            ],
+            [
+              "dent",
+              "jbḥ.w"
+            ]
+          ]
+        },
+        {
+          "stem": "nḏḥ",
+          "forms": [
+            [
+              "dent",
+              "nḏḥ.t"
+            ],
+            [
+              "dent",
+              "nḏḥ.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "ṯs",
+          "forms": [
+            [
+              "dent",
+              "ṯs"
+            ],
+            [
+              "dent",
+              "ṯs.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "dent",
+          "ḫnr"
+        ],
+        [
+          "dent",
+          "jbḥ"
+        ],
+        [
+          "dent",
+          "jbḥ.w"
+        ],
+        [
+          "dent",
+          "nḏḥ.t"
+        ],
+        [
+          "dent",
+          "nḏḥ.wt"
+        ],
+        [
+          "dent",
+          "ṯs"
+        ],
+        [
+          "dent",
+          "ṯs.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_44",
+      "concept": "tongue",
+      "variants": [
+        {
+          "stem": "ns",
+          "forms": [
+            [
+              "langue",
+              "ns"
+            ],
+            [
+              "langue",
+              "ns.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "langue",
+          "ns"
+        ],
+        [
+          "langue",
+          "ns.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_45",
+      "concept": "claw",
+      "variants": [
+        {
+          "stem": "ꜥgꜣ",
+          "forms": [
+            [
+              "griffe",
+              "ꜥgꜣ.t"
+            ],
+            [
+              "griffe",
+              "ꜥgꜣ.ty"
+            ]
+          ]
+        },
+        {
+          "stem": "ꜥn",
+          "forms": [
+            [
+              "griffe",
+              "ꜥn.t"
+            ],
+            [
+              "griffe",
+              "ꜥn.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "griffe",
+          "ꜥgꜣ.t"
+        ],
+        [
+          "griffe",
+          "ꜥgꜣ.ty"
+        ],
+        [
+          "griffe",
+          "ꜥn.t"
+        ],
+        [
+          "griffe",
+          "ꜥn.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_46",
+      "concept": "foot",
+      "variants": [
+        {
+          "stem": "rd",
+          "forms": [
+            [
+              "pied, jambe",
+              "rd"
+            ],
+            [
+              "pied, jambe",
+              "rd.w"
+            ],
+            [
+              "pied, jambe",
+              "rd.wy"
+            ]
+          ]
+        },
+        {
+          "stem": "ṯb",
+          "forms": [
+            [
+              "pied, jambesandale, pied",
+              "ṯb.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "pied, jambe",
+          "rd"
+        ],
+        [
+          "pied, jambe",
+          "rd.w"
+        ],
+        [
+          "pied, jambe",
+          "rd.wy"
+        ],
+        [
+          "pied, jambesandale, pied",
+          "ṯb.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_47",
+      "concept": "knee",
+      "variants": [
+        {
+          "stem": "mꜣs",
+          "forms": [
+            [
+              "genou",
+              "mꜣs.t"
+            ]
+          ]
+        },
+        {
+          "stem": "pꜣd",
+          "forms": [
+            [
+              "genou",
+              "pꜣd"
+            ],
+            [
+              "genou",
+              "pꜣd.w"
+            ],
+            [
+              "genou",
+              "pꜣd.wy"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "genou",
+          "mꜣs.t"
+        ],
+        [
+          "genou",
+          "pꜣd"
+        ],
+        [
+          "genou",
+          "pꜣd.w"
+        ],
+        [
+          "genou",
+          "pꜣd.wy"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_48",
+      "concept": "hand",
+      "variants": [
+        {
+          "stem": "ḏr",
+          "forms": [
+            [
+              "main",
+              "ḏr.t"
+            ],
+            [
+              "main",
+              "ḏr.ty"
+            ],
+            [
+              "main",
+              "ḏr.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "main",
+          "ḏr.t"
+        ],
+        [
+          "main",
+          "ḏr.ty"
+        ],
+        [
+          "main",
+          "ḏr.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_49",
+      "concept": "belly",
+      "variants": [
+        {
+          "stem": "ngꜣ",
+          "forms": [
+            [
+              "ventre",
+              "ngꜣy"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "ventre",
+          "ngꜣy"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_50",
+      "concept": "neck",
+      "variants": [
+        {
+          "stem": "ḫ",
+          "forms": [
+            [
+              "cou",
+              "ḫḫ"
+            ]
+          ]
+        },
+        {
+          "stem": "nḥb",
+          "forms": [
+            [
+              "cou, nuque",
+              "nḥb.t"
+            ],
+            [
+              "cou, nuque",
+              "nḥb.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "wsr",
+          "forms": [
+            [
+              "cou",
+              "wsr.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "cou",
+          "ḫḫ"
+        ],
+        [
+          "cou, nuque",
+          "nḥb.t"
+        ],
+        [
+          "cou, nuque",
+          "nḥb.wt"
+        ],
+        [
+          "cou",
+          "wsr.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_51",
+      "concept": "breasts",
+      "variants": [
+        {
+          "stem": "bn",
+          "forms": [
+            [
+              "seins",
+              "bn.ty"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "seins",
+          "bn.ty"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_52",
+      "concept": "heart",
+      "variants": [
+        {
+          "stem": "ḥꜣt",
+          "forms": [
+            [
+              "coeur",
+              "ḥꜣty"
+            ],
+            [
+              "coeur",
+              "ḥꜣty.w"
+            ]
+          ]
+        },
+        {
+          "stem": "jb",
+          "forms": [
+            [
+              "coeur",
+              "jb"
+            ],
+            [
+              "coeur",
+              "jb.w"
+            ]
+          ]
+        },
+        {
+          "stem": "nṯr",
+          "forms": [
+            [
+              "cœur (des dieux et des rois)",
+              "nṯrj"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "coeur",
+          "ḥꜣty"
+        ],
+        [
+          "coeur",
+          "ḥꜣty.w"
+        ],
+        [
+          "coeur",
+          "jb"
+        ],
+        [
+          "coeur",
+          "jb.w"
+        ],
+        [
+          "cœur (des dieux et des rois)",
+          "nṯrj"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_53",
+      "concept": "liver",
+      "variants": [
+        {
+          "stem": "mjs",
+          "forms": [
+            [
+              "foie",
+              "mjs.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "foie",
+          "mjs.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_54",
+      "concept": "drink",
+      "variants": [
+        {
+          "stem": "ḫr-swr",
+          "forms": [
+            [
+              "boire",
+              "ḫr-swr"
+            ]
+          ]
+        },
+        {
+          "stem": "swr",
+          "forms": [
+            [
+              "boire",
+              "swr"
+            ],
+            [
+              "boire",
+              "swr.n"
+            ],
+            [
+              "boire",
+              "swr.tw"
+            ],
+            [
+              "boire",
+              "swr.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "boire",
+          "ḫr-swr"
+        ],
+        [
+          "boire",
+          "swr"
+        ],
+        [
+          "boire",
+          "swr.n"
+        ],
+        [
+          "boire",
+          "swr.tw"
+        ],
+        [
+          "boire",
+          "swr.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_55",
+      "concept": "eat",
+      "variants": [
+        {
+          "stem": "ḫr-wnm",
+          "forms": [
+            [
+              "manger",
+              "ḫr-wnm"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳ",
+          "forms": [
+            [
+              "manger",
+              "ḳḳ"
+            ]
+          ]
+        },
+        {
+          "stem": "sdb",
+          "forms": [
+            [
+              "manger, mâcher",
+              "sdb"
+            ]
+          ]
+        },
+        {
+          "stem": "wnm",
+          "forms": [
+            [
+              "manger",
+              "j.wnm"
+            ],
+            [
+              "manger",
+              "wnm"
+            ],
+            [
+              "manger",
+              "wnm.n"
+            ],
+            [
+              "manger",
+              "wnm.tw"
+            ],
+            [
+              "manger",
+              "wnm.w"
+            ],
+            [
+              "manger",
+              "wnmw"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "manger",
+          "ḫr-wnm"
+        ],
+        [
+          "manger",
+          "j.wnm"
+        ],
+        [
+          "manger",
+          "ḳḳ"
+        ],
+        [
+          "manger, mâcher",
+          "sdb"
+        ],
+        [
+          "manger",
+          "wnm"
+        ],
+        [
+          "manger",
+          "wnm.n"
+        ],
+        [
+          "manger",
+          "wnm.tw"
+        ],
+        [
+          "manger",
+          "wnm.w"
+        ],
+        [
+          "manger",
+          "wnmw"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_56",
+      "concept": "bite",
+      "variants": [
+        {
+          "stem": "psḥ",
+          "forms": [
+            [
+              "mordre, piquer",
+              "j.psḥ"
+            ],
+            [
+              "mordre, piquer",
+              "psḥ"
+            ],
+            [
+              "mordre, piquer",
+              "psḥ.n"
+            ],
+            [
+              "mordre, piquer",
+              "psḥ.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "mordre, piquer",
+          "j.psḥ"
+        ],
+        [
+          "mordre, piquer",
+          "psḥ"
+        ],
+        [
+          "mordre, piquer",
+          "psḥ.n"
+        ],
+        [
+          "mordre, piquer",
+          "psḥ.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_57",
+      "concept": "see",
+      "variants": [
+        {
+          "stem": "dg",
+          "forms": [
+            [
+              "voir",
+              "dg"
+            ],
+            [
+              "voir",
+              "dgg"
+            ],
+            [
+              "voir",
+              "dgg.tw"
+            ],
+            [
+              "voir",
+              "dgj.n"
+            ],
+            [
+              "voir",
+              "dgj.t"
+            ],
+            [
+              "voir",
+              "dgy"
+            ]
+          ]
+        },
+        {
+          "stem": "ḫf",
+          "forms": [
+            [
+              "voir, apercevoir",
+              "ḫf"
+            ],
+            [
+              "voir, apercevoir",
+              "ḫf.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "jḫ",
+          "forms": [
+            [
+              "voir",
+              "jḫ.ptr"
+            ]
+          ]
+        },
+        {
+          "stem": "mꜣꜣ",
+          "forms": [
+            [
+              "voir",
+              "kꜣ-mꜣꜣ"
+            ],
+            [
+              "voir",
+              "mꜣꜣ"
+            ],
+            [
+              "voir",
+              "mꜣꜣ.n"
+            ],
+            [
+              "voir",
+              "mꜣꜣ.n.tw"
+            ],
+            [
+              "voir",
+              "mꜣꜣ.t(y)"
+            ],
+            [
+              "voir",
+              "mꜣꜣ.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "ptr",
+          "forms": [
+            [
+              "voir",
+              "j.ptr"
+            ],
+            [
+              "voir",
+              "kꜣ-ptr"
+            ],
+            [
+              "voir",
+              "ptr"
+            ],
+            [
+              "voir",
+              "ptr.n"
+            ],
+            [
+              "voir",
+              "ptr.tw"
+            ],
+            [
+              "voir",
+              "ptrj"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "voir",
+          "dg"
+        ],
+        [
+          "voir",
+          "dgg"
+        ],
+        [
+          "voir",
+          "dgg.tw"
+        ],
+        [
+          "voir",
+          "dgj.n"
+        ],
+        [
+          "voir",
+          "dgj.t"
+        ],
+        [
+          "voir",
+          "dgy"
+        ],
+        [
+          "voir, apercevoir",
+          "ḫf"
+        ],
+        [
+          "voir, apercevoir",
+          "ḫf.tw"
+        ],
+        [
+          "voir",
+          "j.ptr"
+        ],
+        [
+          "voir",
+          "jḫ.ptr"
+        ],
+        [
+          "voir",
+          "kꜣ-mꜣꜣ"
+        ],
+        [
+          "voir",
+          "kꜣ-ptr"
+        ],
+        [
+          "voir",
+          "mꜣꜣ"
+        ],
+        [
+          "voir",
+          "mꜣꜣ.n"
+        ],
+        [
+          "voir",
+          "mꜣꜣ.n.tw"
+        ],
+        [
+          "voir",
+          "mꜣꜣ.t(y)"
+        ],
+        [
+          "voir",
+          "mꜣꜣ.tw"
+        ],
+        [
+          "voir",
+          "ptr"
+        ],
+        [
+          "voir",
+          "ptr.n"
+        ],
+        [
+          "voir",
+          "ptr.tw"
+        ],
+        [
+          "voir",
+          "ptrj"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_58",
+      "concept": "hear",
+      "variants": [
+        {
+          "stem": "ꜥḏ",
+          "forms": [
+            [
+              "entendre (?)",
+              "ꜥḏ"
+            ]
+          ]
+        },
+        {
+          "stem": "sḏm",
+          "forms": [
+            [
+              "entendre",
+              "j.sḏm"
+            ],
+            [
+              "entendre",
+              "kꜣ-sḏm"
+            ],
+            [
+              "entendre",
+              "sḏm"
+            ],
+            [
+              "entendre",
+              "sḏm.n"
+            ],
+            [
+              "entendre",
+              "sḏm.t"
+            ],
+            [
+              "entendre",
+              "sḏm.tw"
+            ],
+            [
+              "entendre",
+              "sḏm.ty.fy"
+            ],
+            [
+              "entendre",
+              "sḏm.w"
+            ]
+          ]
+        },
+        {
+          "stem": "smt",
+          "forms": [
+            [
+              "entendre, écouter",
+              "smt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "entendre (?)",
+          "ꜥḏ"
+        ],
+        [
+          "entendre",
+          "j.sḏm"
+        ],
+        [
+          "entendre",
+          "kꜣ-sḏm"
+        ],
+        [
+          "entendre",
+          "sḏm"
+        ],
+        [
+          "entendre",
+          "sḏm.n"
+        ],
+        [
+          "entendre",
+          "sḏm.t"
+        ],
+        [
+          "entendre",
+          "sḏm.tw"
+        ],
+        [
+          "entendre",
+          "sḏm.ty.fy"
+        ],
+        [
+          "entendre",
+          "sḏm.w"
+        ],
+        [
+          "entendre, écouter",
+          "smt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_59",
+      "concept": "know",
+      "variants": [
+        {
+          "stem": "jḫ-rḫ",
+          "forms": [
+            [
+              "apprendre à connaître",
+              "jḫ-rḫ"
+            ]
+          ]
+        },
+        {
+          "stem": "rḫ",
+          "forms": [
+            [
+              "apprendre à connaître",
+              "j.rḫ"
+            ],
+            [
+              "apprendre à connaître",
+              "kꜣ-rḫ"
+            ],
+            [
+              "apprendre à connaître",
+              "rḫ"
+            ],
+            [
+              "apprendre à connaître",
+              "rḫ.kwj"
+            ],
+            [
+              "apprendre à connaître",
+              "rḫ.n"
+            ],
+            [
+              "apprendre à connaître",
+              "rḫ.t"
+            ],
+            [
+              "apprendre à connaître",
+              "rḫ.tj"
+            ],
+            [
+              "apprendre à connaître",
+              "rḫ.tw"
+            ],
+            [
+              "apprendre à connaître",
+              "rḫy"
+            ]
+          ]
+        },
+        {
+          "stem": "sjꜣ",
+          "forms": [
+            [
+              "reconnaître",
+              "sjꜣ"
+            ],
+            [
+              "reconnaître",
+              "sjꜣ.n"
+            ],
+            [
+              "reconnaître",
+              "sjꜣ.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "swn",
+          "forms": [
+            [
+              "reconnaître",
+              "swn"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "apprendre à connaître",
+          "j.rḫ"
+        ],
+        [
+          "apprendre à connaître",
+          "jḫ-rḫ"
+        ],
+        [
+          "apprendre à connaître",
+          "kꜣ-rḫ"
+        ],
+        [
+          "apprendre à connaître",
+          "rḫ"
+        ],
+        [
+          "apprendre à connaître",
+          "rḫ.kwj"
+        ],
+        [
+          "apprendre à connaître",
+          "rḫ.n"
+        ],
+        [
+          "apprendre à connaître",
+          "rḫ.t"
+        ],
+        [
+          "apprendre à connaître",
+          "rḫ.tj"
+        ],
+        [
+          "apprendre à connaître",
+          "rḫ.tw"
+        ],
+        [
+          "apprendre à connaître",
+          "rḫy"
+        ],
+        [
+          "reconnaître",
+          "sjꜣ"
+        ],
+        [
+          "reconnaître",
+          "sjꜣ.n"
+        ],
+        [
+          "reconnaître",
+          "sjꜣ.tw"
+        ],
+        [
+          "reconnaître",
+          "swn"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_60",
+      "concept": "sleep",
+      "variants": [
+        {
+          "stem": "ꜥꜥw",
+          "forms": [
+            [
+              "dormir",
+              "ꜥꜥwj"
+            ]
+          ]
+        },
+        {
+          "stem": "ꜥwn",
+          "forms": [
+            [
+              "dormir",
+              "ꜥwn.n"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳd",
+          "forms": [
+            [
+              "dormir",
+              "ḳd"
+            ],
+            [
+              "sommeil",
+              "ḳd"
+            ],
+            [
+              "sommeil",
+              "ḳd.t"
+            ],
+            [
+              "sommeil",
+              "ḳd.wt"
+            ],
+            [
+              "sommeil",
+              "ḳdd"
+            ]
+          ]
+        },
+        {
+          "stem": "nḳd",
+          "forms": [
+            [
+              "dormir",
+              "nḳdd"
+            ]
+          ]
+        },
+        {
+          "stem": "nmꜥ",
+          "forms": [
+            [
+              "dormir",
+              "nmꜥ"
+            ],
+            [
+              "dormir",
+              "nmꜥ.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "sḏr",
+          "forms": [
+            [
+              "passer la nuit, dormir",
+              "sḏr"
+            ],
+            [
+              "passer la nuit, dormir",
+              "sḏr.kwj"
+            ],
+            [
+              "passer la nuit, dormir",
+              "sḏr.n"
+            ],
+            [
+              "passer la nuit, dormir",
+              "sḏr.tj"
+            ],
+            [
+              "passer la nuit, dormir",
+              "sḏr.tw"
+            ],
+            [
+              "passer la nuit, dormir",
+              "sḏr.w"
+            ],
+            [
+              "passer la nuit, dormir",
+              "sḏr.wjn"
+            ]
+          ]
+        },
+        {
+          "stem": "swḫꜣ",
+          "forms": [
+            [
+              "passer la nuit",
+              "swḫꜣ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "dormir",
+          "ꜥꜥwj"
+        ],
+        [
+          "dormir",
+          "ꜥwn.n"
+        ],
+        [
+          "dormir",
+          "ḳd"
+        ],
+        [
+          "sommeil",
+          "ḳd"
+        ],
+        [
+          "sommeil",
+          "ḳd.t"
+        ],
+        [
+          "sommeil",
+          "ḳd.wt"
+        ],
+        [
+          "sommeil",
+          "ḳdd"
+        ],
+        [
+          "dormir",
+          "nḳdd"
+        ],
+        [
+          "dormir",
+          "nmꜥ"
+        ],
+        [
+          "dormir",
+          "nmꜥ.tw"
+        ],
+        [
+          "passer la nuit, dormir",
+          "sḏr"
+        ],
+        [
+          "passer la nuit, dormir",
+          "sḏr.kwj"
+        ],
+        [
+          "passer la nuit, dormir",
+          "sḏr.n"
+        ],
+        [
+          "passer la nuit, dormir",
+          "sḏr.tj"
+        ],
+        [
+          "passer la nuit, dormir",
+          "sḏr.tw"
+        ],
+        [
+          "passer la nuit, dormir",
+          "sḏr.w"
+        ],
+        [
+          "passer la nuit, dormir",
+          "sḏr.wjn"
+        ],
+        [
+          "passer la nuit",
+          "swḫꜣ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_61",
+      "concept": "die",
+      "variants": [
+        {
+          "stem": "ḫp",
+          "forms": [
+            [
+              "mourir",
+              "ḫpj.t"
+            ]
+          ]
+        },
+        {
+          "stem": "mt",
+          "forms": [
+            [
+              "mourir",
+              "mt.n"
+            ]
+          ]
+        },
+        {
+          "stem": "mwt",
+          "forms": [
+            [
+              "mourir",
+              "mw.t"
+            ],
+            [
+              "mourir",
+              "mwt"
+            ],
+            [
+              "mourir",
+              "mwt.kwj"
+            ],
+            [
+              "mourir",
+              "mwt.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "swḏꜣ",
+          "forms": [
+            [
+              "mourir",
+              "swḏꜣ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "mourir",
+          "ḫpj.t"
+        ],
+        [
+          "mourir",
+          "mt.n"
+        ],
+        [
+          "mourir",
+          "mw.t"
+        ],
+        [
+          "mourir",
+          "mwt"
+        ],
+        [
+          "mourir",
+          "mwt.kwj"
+        ],
+        [
+          "mourir",
+          "mwt.tw"
+        ],
+        [
+          "mourir",
+          "swḏꜣ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_62",
+      "concept": "kill",
+      "variants": [
+        {
+          "stem": "ẖdb",
+          "forms": [
+            [
+              "tuer",
+              "ḫdb"
+            ],
+            [
+              "tuer",
+              "ẖdb"
+            ],
+            [
+              "tuer",
+              "ẖdb.n"
+            ],
+            [
+              "tuer",
+              "ḫdb.tw"
+            ],
+            [
+              "tuer",
+              "ẖdb.tw"
+            ],
+            [
+              "tuer",
+              "ẖdb.w"
+            ],
+            [
+              "tuer",
+              "j.ḫdb"
+            ],
+            [
+              "tuer",
+              "j.ẖdb"
+            ]
+          ]
+        },
+        {
+          "stem": "ḫr-smꜣ",
+          "forms": [
+            [
+              "tuer",
+              "ḫr-smꜣ"
+            ]
+          ]
+        },
+        {
+          "stem": "smꜣ",
+          "forms": [
+            [
+              "tuer",
+              "smꜣ"
+            ],
+            [
+              "tuer",
+              "smꜣ.n"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "tuer",
+          "ḫdb"
+        ],
+        [
+          "tuer",
+          "ẖdb"
+        ],
+        [
+          "tuer",
+          "ẖdb.n"
+        ],
+        [
+          "tuer",
+          "ḫdb.tw"
+        ],
+        [
+          "tuer",
+          "ẖdb.tw"
+        ],
+        [
+          "tuer",
+          "ẖdb.w"
+        ],
+        [
+          "tuer",
+          "ḫr-smꜣ"
+        ],
+        [
+          "tuer",
+          "j.ḫdb"
+        ],
+        [
+          "tuer",
+          "j.ẖdb"
+        ],
+        [
+          "tuer",
+          "smꜣ"
+        ],
+        [
+          "tuer",
+          "smꜣ.n"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_63",
+      "concept": "swim",
+      "variants": [
+        {
+          "stem": "tꜣḥ",
+          "forms": [
+            [
+              "plonger",
+              "tꜣḥ"
+            ],
+            [
+              "plonger",
+              "tꜣḥ.n"
+            ],
+            [
+              "plonger",
+              "tꜣḥ.tw"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "plonger",
+          "tꜣḥ"
+        ],
+        [
+          "plonger",
+          "tꜣḥ.n"
+        ],
+        [
+          "plonger",
+          "tꜣḥ.tw"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_64",
+      "concept": "fly",
+      "variants": [
+        {
+          "stem": "ꜥẖ",
+          "forms": [
+            [
+              "voler",
+              "ꜥẖ.n"
+            ],
+            [
+              "voler",
+              "ꜥẖ.t"
+            ],
+            [
+              "voler",
+              "ꜥḫy"
+            ]
+          ]
+        },
+        {
+          "stem": "ꜥp",
+          "forms": [
+            [
+              "voler",
+              "ꜥp"
+            ]
+          ]
+        },
+        {
+          "stem": "nm",
+          "forms": [
+            [
+              "voler",
+              "nm"
+            ]
+          ]
+        },
+        {
+          "stem": "pꜣ",
+          "forms": [
+            [
+              "voler",
+              "pꜣ"
+            ],
+            [
+              "voler",
+              "pꜣ.n"
+            ],
+            [
+              "voler",
+              "pꜣw"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "voler",
+          "ꜥẖ.n"
+        ],
+        [
+          "voler",
+          "ꜥẖ.t"
+        ],
+        [
+          "voler",
+          "ꜥḫy"
+        ],
+        [
+          "voler",
+          "ꜥp"
+        ],
+        [
+          "voler",
+          "nm"
+        ],
+        [
+          "voler",
+          "pꜣ"
+        ],
+        [
+          "voler",
+          "pꜣ.n"
+        ],
+        [
+          "voler",
+          "pꜣw"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_65",
+      "concept": "walk",
+      "variants": [
+        {
+          "stem": "ḫnd",
+          "forms": [
+            [
+              "marcher",
+              "ḫnd"
+            ],
+            [
+              "marcher",
+              "ḫnd.n"
+            ]
+          ]
+        },
+        {
+          "stem": "mšꜥ",
+          "forms": [
+            [
+              "marcher",
+              "mšꜥ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "marcher",
+          "ḫnd"
+        ],
+        [
+          "marcher",
+          "ḫnd.n"
+        ],
+        [
+          "marcher",
+          "mšꜥ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_66",
+      "concept": "come",
+      "variants": [
+        {
+          "stem": "ḫr-jw",
+          "forms": [
+            [
+              "venir",
+              "ḫr-jw"
+            ]
+          ]
+        },
+        {
+          "stem": "j",
+          "forms": [
+            [
+              "venir",
+              "jy"
+            ],
+            [
+              "venir",
+              "jy.kwj"
+            ],
+            [
+              "venir",
+              "jy.n"
+            ],
+            [
+              "venir",
+              "jy.t"
+            ],
+            [
+              "venir",
+              "jy.tj"
+            ],
+            [
+              "venir",
+              "jy.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "jḫ-jwt",
+          "forms": [
+            [
+              "venir",
+              "jḫ-jwt"
+            ]
+          ]
+        },
+        {
+          "stem": "jw",
+          "forms": [
+            [
+              "venir",
+              "j.jw"
+            ],
+            [
+              "venir",
+              "jw"
+            ],
+            [
+              "venir",
+              "jw.jn"
+            ],
+            [
+              "venir",
+              "jw.t"
+            ],
+            [
+              "venir",
+              "jw.tw"
+            ],
+            [
+              "venir",
+              "jw.ty.fy"
+            ],
+            [
+              "venir",
+              "jwj"
+            ],
+            [
+              "venir",
+              "kꜣ-jw"
+            ]
+          ]
+        },
+        {
+          "stem": "m",
+          "forms": [
+            [
+              "venir",
+              "my"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "venir",
+          "ḫr-jw"
+        ],
+        [
+          "venir",
+          "j.jw"
+        ],
+        [
+          "venir",
+          "jḫ-jwt"
+        ],
+        [
+          "venir",
+          "jw"
+        ],
+        [
+          "venir",
+          "jw.jn"
+        ],
+        [
+          "venir",
+          "jw.t"
+        ],
+        [
+          "venir",
+          "jw.tw"
+        ],
+        [
+          "venir",
+          "jw.ty.fy"
+        ],
+        [
+          "venir",
+          "jwj"
+        ],
+        [
+          "venir",
+          "jy"
+        ],
+        [
+          "venir",
+          "jy.kwj"
+        ],
+        [
+          "venir",
+          "jy.n"
+        ],
+        [
+          "venir",
+          "jy.t"
+        ],
+        [
+          "venir",
+          "jy.tj"
+        ],
+        [
+          "venir",
+          "jy.tw"
+        ],
+        [
+          "venir",
+          "kꜣ-jw"
+        ],
+        [
+          "venir",
+          "my"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_67",
+      "concept": "lie",
+      "variants": [
+        {
+          "stem": "ḳḏ",
+          "forms": [
+            [
+              "allonger",
+              "ḳḏḏ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "allonger",
+          "ḳḏḏ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_68",
+      "concept": "sit",
+      "variants": [
+        {
+          "stem": "ḥms",
+          "forms": [
+            [
+              "être assis",
+              "ḥms"
+            ],
+            [
+              "être assis",
+              "ḥms.kwj"
+            ],
+            [
+              "être assis",
+              "ḥms.n"
+            ],
+            [
+              "être assis",
+              "ḥms.t"
+            ],
+            [
+              "être assis",
+              "ḥms.tj"
+            ],
+            [
+              "être assis",
+              "ḥms.tjwnj"
+            ],
+            [
+              "être assis",
+              "ḥms.tw"
+            ],
+            [
+              "être assis",
+              "ḥmsj"
+            ],
+            [
+              "être assis",
+              "ḥmsj.t"
+            ]
+          ]
+        },
+        {
+          "stem": "snḏm",
+          "forms": [
+            [
+              "être assis",
+              "snḏm"
+            ],
+            [
+              "être assis",
+              "snḏm.kwj"
+            ],
+            [
+              "être assis",
+              "snḏm.n"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "être assis",
+          "ḥms"
+        ],
+        [
+          "être assis",
+          "ḥms.kwj"
+        ],
+        [
+          "être assis",
+          "ḥms.n"
+        ],
+        [
+          "être assis",
+          "ḥms.t"
+        ],
+        [
+          "être assis",
+          "ḥms.tj"
+        ],
+        [
+          "être assis",
+          "ḥms.tjwnj"
+        ],
+        [
+          "être assis",
+          "ḥms.tw"
+        ],
+        [
+          "être assis",
+          "ḥmsj"
+        ],
+        [
+          "être assis",
+          "ḥmsj.t"
+        ],
+        [
+          "être assis",
+          "snḏm"
+        ],
+        [
+          "être assis",
+          "snḏm.kwj"
+        ],
+        [
+          "être assis",
+          "snḏm.n"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_69",
+      "concept": "stand",
+      "variants": [
+        {
+          "stem": "ꜥḥꜥ",
+          "forms": [
+            [
+              "être debout",
+              "ꜥḥꜥ"
+            ],
+            [
+              "être debout",
+              "ꜥḥꜥ.kwj"
+            ],
+            [
+              "être debout",
+              "ꜥḥꜥ.n"
+            ],
+            [
+              "être debout",
+              "ꜥḥꜥ.tj"
+            ],
+            [
+              "être debout",
+              "ꜥḥꜥ.tw"
+            ],
+            [
+              "être debout",
+              "ꜥḥꜥ.w"
+            ],
+            [
+              "être debout",
+              "ꜥḥꜥ.wyn"
+            ]
+          ]
+        },
+        {
+          "stem": "dwꜣ",
+          "forms": [
+            [
+              "se lever",
+              "dwꜣ"
+            ]
+          ]
+        },
+        {
+          "stem": "nhp",
+          "forms": [
+            [
+              "se lever (le matin)",
+              "nhp"
+            ]
+          ]
+        },
+        {
+          "stem": "wbn",
+          "forms": [
+            [
+              "se lever, briller",
+              "wbn"
+            ],
+            [
+              "se lever, briller",
+              "wbn.n"
+            ],
+            [
+              "se lever, briller",
+              "wbn.t"
+            ],
+            [
+              "se lever, briller",
+              "wbn.tj"
+            ],
+            [
+              "se lever, briller",
+              "wbn.tw"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "être debout",
+          "ꜥḥꜥ"
+        ],
+        [
+          "être debout",
+          "ꜥḥꜥ.kwj"
+        ],
+        [
+          "être debout",
+          "ꜥḥꜥ.n"
+        ],
+        [
+          "être debout",
+          "ꜥḥꜥ.tj"
+        ],
+        [
+          "être debout",
+          "ꜥḥꜥ.tw"
+        ],
+        [
+          "être debout",
+          "ꜥḥꜥ.w"
+        ],
+        [
+          "être debout",
+          "ꜥḥꜥ.wyn"
+        ],
+        [
+          "se lever",
+          "dwꜣ"
+        ],
+        [
+          "se lever (le matin)",
+          "nhp"
+        ],
+        [
+          "se lever, briller",
+          "wbn"
+        ],
+        [
+          "se lever, briller",
+          "wbn.n"
+        ],
+        [
+          "se lever, briller",
+          "wbn.t"
+        ],
+        [
+          "se lever, briller",
+          "wbn.tj"
+        ],
+        [
+          "se lever, briller",
+          "wbn.tw"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_70",
+      "concept": "give",
+      "variants": [
+        {
+          "stem": "d",
+          "forms": [
+            [
+              "donner",
+              "dd"
+            ],
+            [
+              "donner",
+              "dd.tw"
+            ],
+            [
+              "donner",
+              "dj"
+            ],
+            [
+              "donner",
+              "dj.kwj"
+            ],
+            [
+              "donner",
+              "dj.n"
+            ],
+            [
+              "donner",
+              "dj.t"
+            ],
+            [
+              "donner",
+              "dj.tw"
+            ],
+            [
+              "donner",
+              "dy.t"
+            ],
+            [
+              "donner",
+              "j.dj"
+            ],
+            [
+              "donner",
+              "kꜣ-dj"
+            ]
+          ]
+        },
+        {
+          "stem": "ḥnk",
+          "forms": [
+            [
+              "donner, offrir",
+              "ḥnk"
+            ],
+            [
+              "donner, offrir",
+              "ḥnk.n"
+            ],
+            [
+              "donner, offrir",
+              "ḥnk.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "jḫ-d",
+          "forms": [
+            [
+              "donner",
+              "jḫ-dj"
+            ]
+          ]
+        },
+        {
+          "stem": "jm",
+          "forms": [
+            [
+              "donner",
+              "jmy"
+            ]
+          ]
+        },
+        {
+          "stem": "nḥb",
+          "forms": [
+            [
+              "donner, prêter",
+              "nḥb"
+            ]
+          ]
+        },
+        {
+          "stem": "rd",
+          "forms": [
+            [
+              "donner",
+              "rdj"
+            ],
+            [
+              "donner",
+              "rdj.jn"
+            ],
+            [
+              "donner",
+              "rdj.n"
+            ],
+            [
+              "donner",
+              "rdj.n.tw"
+            ],
+            [
+              "donner",
+              "rdj.t"
+            ],
+            [
+              "donner",
+              "rdy.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "donner",
+          "dd"
+        ],
+        [
+          "donner",
+          "dd.tw"
+        ],
+        [
+          "donner",
+          "dj"
+        ],
+        [
+          "donner",
+          "dj.kwj"
+        ],
+        [
+          "donner",
+          "dj.n"
+        ],
+        [
+          "donner",
+          "dj.t"
+        ],
+        [
+          "donner",
+          "dj.tw"
+        ],
+        [
+          "donner",
+          "dy.t"
+        ],
+        [
+          "donner, offrir",
+          "ḥnk"
+        ],
+        [
+          "donner, offrir",
+          "ḥnk.n"
+        ],
+        [
+          "donner, offrir",
+          "ḥnk.tw"
+        ],
+        [
+          "donner",
+          "j.dj"
+        ],
+        [
+          "donner",
+          "jḫ-dj"
+        ],
+        [
+          "donner",
+          "jmy"
+        ],
+        [
+          "donner",
+          "kꜣ-dj"
+        ],
+        [
+          "donner, prêter",
+          "nḥb"
+        ],
+        [
+          "donner",
+          "rdj"
+        ],
+        [
+          "donner",
+          "rdj.jn"
+        ],
+        [
+          "donner",
+          "rdj.n"
+        ],
+        [
+          "donner",
+          "rdj.n.tw"
+        ],
+        [
+          "donner",
+          "rdj.t"
+        ],
+        [
+          "donner",
+          "rdy.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_71",
+      "concept": "say",
+      "variants": [
+        {
+          "stem": "ḏd",
+          "forms": [
+            [
+              "dire",
+              "ḏd"
+            ],
+            [
+              "dire",
+              "ḏd(.t).n"
+            ],
+            [
+              "dire",
+              "ḏd.ḫr"
+            ],
+            [
+              "dire",
+              "ḏd.jn"
+            ],
+            [
+              "dire",
+              "ḏd.n"
+            ],
+            [
+              "dire",
+              "ḏd.tw"
+            ],
+            [
+              "dire",
+              "ḏd.ty"
+            ],
+            [
+              "dire",
+              "j.ḏd"
+            ],
+            [
+              "dire",
+              "kꜣ-ḏd"
+            ]
+          ]
+        },
+        {
+          "stem": "ḫr",
+          "forms": [
+            [
+              "dire",
+              "ḫr"
+            ],
+            [
+              "dire",
+              "ḫr.kwj"
+            ],
+            [
+              "dire",
+              "ḫr.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "ḫr-ḏd",
+          "forms": [
+            [
+              "dire",
+              "ḫr-ḏd"
+            ]
+          ]
+        },
+        {
+          "stem": "kꜣ",
+          "forms": [
+            [
+              "dire",
+              "kꜣ"
+            ],
+            [
+              "dire",
+              "kꜣ.n"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "dire",
+          "ḏd"
+        ],
+        [
+          "dire",
+          "ḏd(.t).n"
+        ],
+        [
+          "dire",
+          "ḏd.ḫr"
+        ],
+        [
+          "dire",
+          "ḏd.jn"
+        ],
+        [
+          "dire",
+          "ḏd.n"
+        ],
+        [
+          "dire",
+          "ḏd.tw"
+        ],
+        [
+          "dire",
+          "ḏd.ty"
+        ],
+        [
+          "dire",
+          "ḫr"
+        ],
+        [
+          "dire",
+          "ḫr-ḏd"
+        ],
+        [
+          "dire",
+          "ḫr.kwj"
+        ],
+        [
+          "dire",
+          "ḫr.tw"
+        ],
+        [
+          "dire",
+          "j.ḏd"
+        ],
+        [
+          "dire",
+          "kꜣ"
+        ],
+        [
+          "dire",
+          "kꜣ-ḏd"
+        ],
+        [
+          "dire",
+          "kꜣ.n"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_72",
+      "concept": "sun",
+      "variants": [
+        {
+          "stem": "jtn",
+          "forms": [
+            [
+              "disque solaire",
+              "jtn"
+            ],
+            [
+              "disque solaire",
+              "jtn.wy"
+            ]
+          ]
+        },
+        {
+          "stem": "rꜥ",
+          "forms": [
+            [
+              "Rê",
+              "rꜥ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "disque solaire",
+          "jtn"
+        ],
+        [
+          "disque solaire",
+          "jtn.wy"
+        ],
+        [
+          "Rê",
+          "rꜥ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_73",
+      "concept": "moon",
+      "variants": [
+        {
+          "stem": "jꜥḥ",
+          "forms": [
+            [
+              "lune",
+              "jꜥḥ"
+            ],
+            [
+              "lune",
+              "jḥꜥ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "lune",
+          "jꜥḥ"
+        ],
+        [
+          "lune",
+          "jḥꜥ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_74",
+      "concept": "star",
+      "variants": [
+        {
+          "stem": "kbkb",
+          "forms": [
+            [
+              "étoile (?)",
+              "kbkb"
+            ]
+          ]
+        },
+        {
+          "stem": "sbꜣ",
+          "forms": [
+            [
+              "étoile",
+              "sbꜣ"
+            ],
+            [
+              "étoile",
+              "sbꜣ.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "étoile (?)",
+          "kbkb"
+        ],
+        [
+          "étoile",
+          "sbꜣ"
+        ],
+        [
+          "étoile",
+          "sbꜣ.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_75",
+      "concept": "water",
+      "variants": [
+        {
+          "stem": "ḥꜣ",
+          "forms": [
+            [
+              "eau",
+              "ḥꜣ.t"
+            ]
+          ]
+        },
+        {
+          "stem": "mw",
+          "forms": [
+            [
+              "eau",
+              "mw"
+            ],
+            [
+              "eau",
+              "mw.w"
+            ]
+          ]
+        },
+        {
+          "stem": "nḏꜣ",
+          "forms": [
+            [
+              "eau",
+              "nḏꜣ.t"
+            ]
+          ]
+        },
+        {
+          "stem": "nw",
+          "forms": [
+            [
+              "eau",
+              "nwy"
+            ],
+            [
+              "eau",
+              "nwy.t"
+            ]
+          ]
+        },
+        {
+          "stem": "wgꜣ",
+          "forms": [
+            [
+              "eau, inondation",
+              "wgꜣ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "eau",
+          "ḥꜣ.t"
+        ],
+        [
+          "eau",
+          "mw"
+        ],
+        [
+          "eau",
+          "mw.w"
+        ],
+        [
+          "eau",
+          "nḏꜣ.t"
+        ],
+        [
+          "eau",
+          "nwy"
+        ],
+        [
+          "eau",
+          "nwy.t"
+        ],
+        [
+          "eau, inondation",
+          "wgꜣ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_76",
+      "concept": "rain",
+      "variants": [
+        {
+          "stem": "jꜣd",
+          "forms": [
+            [
+              "pluie, rosée",
+              "jꜣd.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "pluie, rosée",
+          "jꜣd.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_77",
+      "concept": "stone",
+      "variants": [
+        {
+          "stem": "ꜥr",
+          "forms": [
+            [
+              "pierre",
+              "ꜥr"
+            ],
+            [
+              "pierre",
+              "ꜥr.w"
+            ]
+          ]
+        },
+        {
+          "stem": "jnr",
+          "forms": [
+            [
+              "pierre",
+              "jnr"
+            ],
+            [
+              "pierre",
+              "jnr.w"
+            ],
+            [
+              "pierre",
+              "jnr.wy"
+            ]
+          ]
+        },
+        {
+          "stem": "rwḏ",
+          "forms": [
+            [
+              "pierre, grès",
+              "rwḏ.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "pierre",
+          "ꜥr"
+        ],
+        [
+          "pierre",
+          "ꜥr.w"
+        ],
+        [
+          "pierre",
+          "jnr"
+        ],
+        [
+          "pierre",
+          "jnr.w"
+        ],
+        [
+          "pierre",
+          "jnr.wy"
+        ],
+        [
+          "pierre, grès",
+          "rwḏ.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_78",
+      "concept": "sand",
+      "variants": [
+        {
+          "stem": "šꜥ",
+          "forms": [
+            [
+              "sable",
+              "šꜥy"
+            ],
+            [
+              "sable",
+              "šꜥy.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "sable",
+          "šꜥy"
+        ],
+        [
+          "sable",
+          "šꜥy.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_79",
+      "concept": "earth",
+      "variants": [
+        {
+          "stem": "gb",
+          "forms": [
+            [
+              "terre",
+              "gbb"
+            ]
+          ]
+        },
+        {
+          "stem": "ḳꜣḥ",
+          "forms": [
+            [
+              "terre",
+              "ḳꜣḥ"
+            ]
+          ]
+        },
+        {
+          "stem": "tꜣ",
+          "forms": [
+            [
+              "terre",
+              "tꜣ"
+            ],
+            [
+              "terre",
+              "tꜣ.w"
+            ],
+            [
+              "terre",
+              "tꜣ.wy"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "terre",
+          "gbb"
+        ],
+        [
+          "terre",
+          "ḳꜣḥ"
+        ],
+        [
+          "terre",
+          "tꜣ"
+        ],
+        [
+          "terre",
+          "tꜣ.w"
+        ],
+        [
+          "terre",
+          "tꜣ.wy"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_80",
+      "concept": "cloud",
+      "variants": [
+        {
+          "stem": "ḳr",
+          "forms": [
+            [
+              "nuage, orage",
+              "ḳrj"
+            ]
+          ]
+        },
+        {
+          "stem": "sṯs",
+          "forms": [
+            [
+              "nuage",
+              "sṯs.w"
+            ]
+          ]
+        },
+        {
+          "stem": "ṯs",
+          "forms": [
+            [
+              "nuage, ciel",
+              "ṯs.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "nuage, orage",
+          "ḳrj"
+        ],
+        [
+          "nuage",
+          "sṯs.w"
+        ],
+        [
+          "nuage, ciel",
+          "ṯs.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_81",
+      "concept": "smoke",
+      "variants": [
+        {
+          "stem": "ḥt",
+          "forms": [
+            [
+              "fumée",
+              "ḥty"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "fumée",
+          "ḥty"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_82",
+      "concept": "fire",
+      "variants": [
+        {
+          "stem": "ḫ",
+          "forms": [
+            [
+              "feu",
+              "ḫ.t"
+            ]
+          ]
+        },
+        {
+          "stem": "nsr",
+          "forms": [
+            [
+              "feu ; inflammation (méd)",
+              "nsr"
+            ]
+          ]
+        },
+        {
+          "stem": "rkḥ",
+          "forms": [
+            [
+              "feu",
+              "rkḥ"
+            ]
+          ]
+        },
+        {
+          "stem": "sḏ",
+          "forms": [
+            [
+              "feu",
+              "sḏ.t"
+            ]
+          ]
+        },
+        {
+          "stem": "stꜣ",
+          "forms": [
+            [
+              "feu, flamme",
+              "stꜣ"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "feu",
+          "ḫ.t"
+        ],
+        [
+          "feu ; inflammation (méd)",
+          "nsr"
+        ],
+        [
+          "feu",
+          "rkḥ"
+        ],
+        [
+          "feu",
+          "sḏ.t"
+        ],
+        [
+          "feu, flamme",
+          "stꜣ"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_83",
+      "concept": "ash",
+      "variants": [
+        {
+          "stem": "ssf",
+          "forms": [
+            [
+              "cendres",
+              "ssf"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "cendres",
+          "ssf"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_84",
+      "concept": "burn",
+      "variants": [
+        {
+          "stem": "ḫt",
+          "forms": [
+            [
+              "brûler ; s'embraser",
+              "ḫt.tj"
+            ]
+          ]
+        },
+        {
+          "stem": "jšf",
+          "forms": [
+            [
+              "brûler, roussir",
+              "jšf"
+            ]
+          ]
+        },
+        {
+          "stem": "mꜣẖ",
+          "forms": [
+            [
+              "brûler (+coeur= avoir peur)",
+              "mꜣẖ"
+            ],
+            [
+              "brûler (+coeur= avoir peur)",
+              "mꜣẖ.n"
+            ],
+            [
+              "brûler (+coeur= avoir peur)",
+              "mꜣẖ.w"
+            ]
+          ]
+        },
+        {
+          "stem": "mḫꜣ",
+          "forms": [
+            [
+              "brûler",
+              "mḫꜣ"
+            ],
+            [
+              "brûler",
+              "mḫꜣ.n"
+            ],
+            [
+              "brûler",
+              "mḫꜣy"
+            ]
+          ]
+        },
+        {
+          "stem": "nsns",
+          "forms": [
+            [
+              "brûler",
+              "nsns"
+            ]
+          ]
+        },
+        {
+          "stem": "nsr",
+          "forms": [
+            [
+              "brûler",
+              "nsr"
+            ]
+          ]
+        },
+        {
+          "stem": "nwḫ",
+          "forms": [
+            [
+              "brûler",
+              "nwḫ"
+            ]
+          ]
+        },
+        {
+          "stem": "rḥ",
+          "forms": [
+            [
+              "brûler",
+              "rḥ"
+            ]
+          ]
+        },
+        {
+          "stem": "rkḥ",
+          "forms": [
+            [
+              "brûler, chauffer",
+              "rkḥ"
+            ],
+            [
+              "brûler, chauffer",
+              "rkḥ.tw"
+            ]
+          ]
+        },
+        {
+          "stem": "snwḫ",
+          "forms": [
+            [
+              "brûler",
+              "snwḫ"
+            ]
+          ]
+        },
+        {
+          "stem": "tkꜣ",
+          "forms": [
+            [
+              "brûler",
+              "tkꜣ"
+            ],
+            [
+              "brûler",
+              "tkꜣ.n"
+            ]
+          ]
+        },
+        {
+          "stem": "wbd",
+          "forms": [
+            [
+              "brûler",
+              "wbd"
+            ],
+            [
+              "brûler",
+              "wbd.n"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "brûler ; s'embraser",
+          "ḫt.tj"
+        ],
+        [
+          "brûler, roussir",
+          "jšf"
+        ],
+        [
+          "brûler (+coeur= avoir peur)",
+          "mꜣẖ"
+        ],
+        [
+          "brûler (+coeur= avoir peur)",
+          "mꜣẖ.n"
+        ],
+        [
+          "brûler (+coeur= avoir peur)",
+          "mꜣẖ.w"
+        ],
+        [
+          "brûler",
+          "mḫꜣ"
+        ],
+        [
+          "brûler",
+          "mḫꜣ.n"
+        ],
+        [
+          "brûler",
+          "mḫꜣy"
+        ],
+        [
+          "brûler",
+          "nsns"
+        ],
+        [
+          "brûler",
+          "nsr"
+        ],
+        [
+          "brûler",
+          "nwḫ"
+        ],
+        [
+          "brûler",
+          "rḥ"
+        ],
+        [
+          "brûler, chauffer",
+          "rkḥ"
+        ],
+        [
+          "brûler, chauffer",
+          "rkḥ.tw"
+        ],
+        [
+          "brûler",
+          "snwḫ"
+        ],
+        [
+          "brûler",
+          "tkꜣ"
+        ],
+        [
+          "brûler",
+          "tkꜣ.n"
+        ],
+        [
+          "brûler",
+          "wbd"
+        ],
+        [
+          "brûler",
+          "wbd.n"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_85",
+      "concept": "path",
+      "variants": [
+        {
+          "stem": "ꜥ-n-šm",
+          "forms": [
+            [
+              "route",
+              "ꜥ-n-šm.t"
+            ]
+          ]
+        },
+        {
+          "stem": "m",
+          "forms": [
+            [
+              "chemin",
+              "mj.t"
+            ],
+            [
+              "chemin",
+              "mj.wt"
+            ]
+          ]
+        },
+        {
+          "stem": "mṯn",
+          "forms": [
+            [
+              "chemin",
+              "mṯn"
+            ],
+            [
+              "chemin",
+              "mṯn.w"
+            ]
+          ]
+        },
+        {
+          "stem": "wꜣ",
+          "forms": [
+            [
+              "chemin",
+              "wꜣ.t"
+            ],
+            [
+              "chemin",
+              "wꜣ.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "route",
+          "ꜥ-n-šm.t"
+        ],
+        [
+          "chemin",
+          "mj.t"
+        ],
+        [
+          "chemin",
+          "mj.wt"
+        ],
+        [
+          "chemin",
+          "mṯn"
+        ],
+        [
+          "chemin",
+          "mṯn.w"
+        ],
+        [
+          "chemin",
+          "wꜣ.t"
+        ],
+        [
+          "chemin",
+          "wꜣ.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_86",
+      "concept": "mountain",
+      "variants": [
+        {
+          "stem": "ḏw",
+          "forms": [
+            [
+              "montagne",
+              "ḏw"
+            ],
+            [
+              "montagne",
+              "ḏw.w"
+            ]
+          ]
+        },
+        {
+          "stem": "ṯs",
+          "forms": [
+            [
+              "montagne, colline, défilé",
+              "ṯs.t"
+            ],
+            [
+              "montagne, colline, défilé",
+              "ṯs.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "montagne",
+          "ḏw"
+        ],
+        [
+          "montagne",
+          "ḏw.w"
+        ],
+        [
+          "montagne, colline, défilé",
+          "ṯs.t"
+        ],
+        [
+          "montagne, colline, défilé",
+          "ṯs.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_87",
+      "concept": "red",
+      "variants": [
+        {
+          "stem": "dšr",
+          "forms": [
+            [
+              "rouge",
+              "dšr"
+            ],
+            [
+              "rouge",
+              "dšr.t"
+            ],
+            [
+              "rouge",
+              "dšr.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "rouge",
+          "dšr"
+        ],
+        [
+          "rouge",
+          "dšr.t"
+        ],
+        [
+          "rouge",
+          "dšr.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_88",
+      "concept": "green",
+      "variants": [
+        {
+          "stem": "wꜣḏ",
+          "forms": [
+            [
+              "vert",
+              "wꜣḏ"
+            ],
+            [
+              "vert",
+              "wꜣḏ.t"
+            ],
+            [
+              "vert",
+              "wꜣḏ.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "vert",
+          "wꜣḏ"
+        ],
+        [
+          "vert",
+          "wꜣḏ.t"
+        ],
+        [
+          "vert",
+          "wꜣḏ.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_89",
+      "concept": "yellow",
+      "variants": [],
+      "members": []
+    },
+    {
+      "name": "CONCEPT_90",
+      "concept": "white",
+      "variants": [
+        {
+          "stem": "ḥḏ",
+          "forms": [
+            [
+              "blanc",
+              "ḥḏ"
+            ],
+            [
+              "blanc",
+              "ḥḏ.t"
+            ],
+            [
+              "blanc",
+              "ḥḏ.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "blanc",
+          "ḥḏ"
+        ],
+        [
+          "blanc",
+          "ḥḏ.t"
+        ],
+        [
+          "blanc",
+          "ḥḏ.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_91",
+      "concept": "black",
+      "variants": [
+        {
+          "stem": "km",
+          "forms": [
+            [
+              "noir",
+              "km"
+            ],
+            [
+              "noir",
+              "km.t"
+            ],
+            [
+              "noir",
+              "km.wt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "noir",
+          "km"
+        ],
+        [
+          "noir",
+          "km.t"
+        ],
+        [
+          "noir",
+          "km.wt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_92",
+      "concept": "night",
+      "variants": [
+        {
+          "stem": "grḥ",
+          "forms": [
+            [
+              "nuit",
+              "grḥ"
+            ],
+            [
+              "nuit",
+              "grḥ.w"
+            ]
+          ]
+        },
+        {
+          "stem": "wšꜣw",
+          "forms": [
+            [
+              "nuit",
+              "wšꜣw"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "nuit",
+          "grḥ"
+        ],
+        [
+          "nuit",
+          "grḥ.w"
+        ],
+        [
+          "nuit",
+          "wšꜣw"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_93",
+      "concept": "hot",
+      "variants": [
+        {
+          "stem": "šm",
+          "forms": [
+            [
+              "être chaud",
+              "šm"
+            ],
+            [
+              "être chaud",
+              "šmm"
+            ],
+            [
+              "être chaud",
+              "šmm.kwj"
+            ],
+            [
+              "être chaud",
+              "šmm.w"
+            ]
+          ]
+        },
+        {
+          "stem": "srf",
+          "forms": [
+            [
+              "être chaud, chauffer",
+              "srf"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "être chaud",
+          "šm"
+        ],
+        [
+          "être chaud",
+          "šmm"
+        ],
+        [
+          "être chaud",
+          "šmm.kwj"
+        ],
+        [
+          "être chaud",
+          "šmm.w"
+        ],
+        [
+          "être chaud, chauffer",
+          "srf"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_94",
+      "concept": "cold",
+      "variants": [
+        {
+          "stem": "ḳb",
+          "forms": [
+            [
+              "fraicheur",
+              "ḳbb"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "fraicheur",
+          "ḳbb"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_95",
+      "concept": "full",
+      "variants": [
+        {
+          "stem": "dn",
+          "forms": [
+            [
+              "remplir",
+              "dn"
+            ]
+          ]
+        },
+        {
+          "stem": "mḥ",
+          "forms": [
+            [
+              "remplir",
+              "j.mḥ"
+            ],
+            [
+              "remplir",
+              "mḥ"
+            ],
+            [
+              "remplir",
+              "mḥ.n"
+            ],
+            [
+              "remplir",
+              "mḥ.tj"
+            ],
+            [
+              "remplir",
+              "mḥ.tw"
+            ],
+            [
+              "remplir",
+              "mḥ.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "remplir",
+          "dn"
+        ],
+        [
+          "remplir",
+          "j.mḥ"
+        ],
+        [
+          "remplir",
+          "mḥ"
+        ],
+        [
+          "remplir",
+          "mḥ.n"
+        ],
+        [
+          "remplir",
+          "mḥ.tj"
+        ],
+        [
+          "remplir",
+          "mḥ.tw"
+        ],
+        [
+          "remplir",
+          "mḥ.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_96",
+      "concept": "new",
+      "variants": [
+        {
+          "stem": "mꜣw",
+          "forms": [
+            [
+              "nouveau",
+              "mꜣw"
+            ],
+            [
+              "nouveau",
+              "mꜣw.t"
+            ],
+            [
+              "nouveau",
+              "mꜣw.w"
+            ],
+            [
+              "nouveau",
+              "mꜣw.wt"
+            ],
+            [
+              "nouveau",
+              "n-mꜣw.t"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "nouveau",
+          "mꜣw"
+        ],
+        [
+          "nouveau",
+          "mꜣw.t"
+        ],
+        [
+          "nouveau",
+          "mꜣw.w"
+        ],
+        [
+          "nouveau",
+          "mꜣw.wt"
+        ],
+        [
+          "nouveau",
+          "n-mꜣw.t"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_97",
+      "concept": "good",
+      "variants": [
+        {
+          "stem": "nfr",
+          "forms": [
+            [
+              "parfait, bon",
+              "nfr"
+            ],
+            [
+              "être bon, être beau",
+              "nfr"
+            ],
+            [
+              "parfait, bonêtre bon, être beau",
+              "nfr"
+            ],
+            [
+              "parfait, bon",
+              "nfr.t"
+            ],
+            [
+              "parfait, bonêtre bon, être beau",
+              "nfr.t"
+            ],
+            [
+              "être bon, être beau",
+              "nfr.tj"
+            ],
+            [
+              "être bon, être beau",
+              "nfr.tw"
+            ],
+            [
+              "parfait, bon",
+              "nfr.ty"
+            ],
+            [
+              "parfait, bon",
+              "nfr.w"
+            ],
+            [
+              "parfait, bon",
+              "nfr.wt"
+            ],
+            [
+              "parfait, bon",
+              "nfr.wy"
+            ]
+          ]
+        },
+        {
+          "stem": "twt",
+          "forms": [
+            [
+              "parfait",
+              "twt"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "parfait, bon",
+          "nfr"
+        ],
+        [
+          "être bon, être beau",
+          "nfr"
+        ],
+        [
+          "parfait, bonêtre bon, être beau",
+          "nfr"
+        ],
+        [
+          "parfait, bon",
+          "nfr.t"
+        ],
+        [
+          "parfait, bonêtre bon, être beau",
+          "nfr.t"
+        ],
+        [
+          "être bon, être beau",
+          "nfr.tj"
+        ],
+        [
+          "être bon, être beau",
+          "nfr.tw"
+        ],
+        [
+          "parfait, bon",
+          "nfr.ty"
+        ],
+        [
+          "parfait, bon",
+          "nfr.w"
+        ],
+        [
+          "parfait, bon",
+          "nfr.wt"
+        ],
+        [
+          "parfait, bon",
+          "nfr.wy"
+        ],
+        [
+          "parfait",
+          "twt"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_98",
+      "concept": "round",
+      "variants": [
+        {
+          "stem": "šn",
+          "forms": [
+            [
+              "être rond ; entourer",
+              "šn"
+            ],
+            [
+              "être rond ; entourer",
+              "šn.n"
+            ],
+            [
+              "être rond ; entourer",
+              "šn.w"
+            ],
+            [
+              "être rond ; entourer",
+              "šnj"
+            ],
+            [
+              "être rond ; entourer",
+              "šnn"
+            ]
+          ]
+        },
+        {
+          "stem": "šww",
+          "forms": [
+            [
+              "être rond ; entourer",
+              "šww"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "être rond ; entourer",
+          "šn"
+        ],
+        [
+          "être rond ; entourer",
+          "šn.n"
+        ],
+        [
+          "être rond ; entourer",
+          "šn.w"
+        ],
+        [
+          "être rond ; entourer",
+          "šnj"
+        ],
+        [
+          "être rond ; entourer",
+          "šnn"
+        ],
+        [
+          "être rond ; entourer",
+          "šww"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_99",
+      "concept": "dry",
+      "variants": [
+        {
+          "stem": "šw",
+          "forms": [
+            [
+              "sec",
+              "šw"
+            ],
+            [
+              "sec",
+              "šw.t"
+            ],
+            [
+              "sec",
+              "šw.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "sec",
+          "šw"
+        ],
+        [
+          "sec",
+          "šw.t"
+        ],
+        [
+          "sec",
+          "šw.w"
+        ]
+      ]
+    },
+    {
+      "name": "CONCEPT_100",
+      "concept": "name",
+      "variants": [
+        {
+          "stem": "rn",
+          "forms": [
+            [
+              "nom",
+              "rn"
+            ],
+            [
+              "nom",
+              "rn.w"
+            ]
+          ]
+        }
+      ],
+      "members": [
+        [
+          "nom",
+          "rn"
+        ],
+        [
+          "nom",
+          "rn.w"
+        ]
+      ]
+    }
+  ]
+}

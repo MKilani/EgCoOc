@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word co-occurrence</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d1f; --bg:#fff; --muted:#666; --line:#d7d7d7; --chip:#f1f1f4; --hit:#2563eb; --nb:#f59e0b; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --fg:#e8e8ea; --bg:#17171a; --muted:#9a9aa3; --line:#3a3a42; --chip:#26262c; } }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--fg); padding:20px; box-sizing:border-box; }
+  h1 { font-size:1.5rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:0 0 6px; }
+  p.lead { color:var(--muted); margin:4px 0 16px; font-size:.92rem; line-height:1.45; max-width:900px; }
+  section { border-top:1px solid var(--line); padding:18px 0; }
+  .ver { color:var(--muted); font-size:.8rem; font-weight:normal; }
+  footer.ver { display:block; margin-top:24px; border-top:1px solid var(--line); padding-top:8px; }
+  .summary { font-size:.85rem; color:var(--muted); }
+  .note { font-size:.85rem; color:var(--muted); margin:4px 0 8px; }
+  .filters { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+  @media (max-width:900px) { .filters { grid-template-columns:1fr; } }
+  .fbox { border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .fhead { display:flex; justify-content:space-between; gap:8px; align-items:baseline; flex-wrap:wrap; }
+  .fctl { display:flex; gap:6px; margin:8px 0; flex-wrap:wrap; }
+  .flist { max-height:200px; overflow-y:auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:2px 10px; }
+  .flist label { font-size:.86rem; display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .flist .n { color:var(--muted); margin-left:auto; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  input[type=search], input[type=text] { font:inherit; padding:7px 10px; border:1px solid var(--line); border-radius:6px; background:var(--bg); color:var(--fg); min-width:200px; }
+  button { font:inherit; padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:var(--chip); color:var(--fg); cursor:pointer; }
+  .grid { display:grid; grid-template-columns: minmax(240px,1fr) minmax(300px,1.25fr) minmax(240px,1fr); gap:12px; align-items:start; margin-top:12px; }
+  @media (max-width:1000px) { .grid { grid-template-columns:1fr; } }
+  .side { display:flex; flex-direction:column; gap:8px; }
+  .slot { border:1px solid var(--line); border-radius:8px; padding:8px; }
+  .slot-head { display:flex; justify-content:space-between; gap:6px; align-items:baseline; font-size:.9rem; margin-bottom:4px; }
+  .slot-list { max-height:calc(15 * 30px); overflow-y:auto; }
+  .row { display:flex; justify-content:space-between; gap:8px; padding:5px 6px; border-radius:6px; cursor:pointer; font-size:.9rem; line-height:20px; }
+  .row:hover { background:var(--chip); }
+  .row .c { color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .center { border:1px solid var(--line); border-radius:8px; padding:10px; }
+  .picker { position:relative; }
+  .picker input { width:100%; box-sizing:border-box; }
+  .dropdown { position:absolute; top:100%; left:0; right:0; z-index:20; max-height:300px; overflow-y:auto; background:var(--bg); border:1px solid var(--line); border-radius:6px; margin-top:2px; box-shadow:0 6px 18px rgba(0,0,0,.15); display:none; }
+  .dropdown.open { display:block; }
+  .dropdown div { padding:6px 10px; cursor:pointer; display:flex; justify-content:space-between; gap:12px; font-size:.9rem; }
+  .dropdown div:hover { background:var(--chip); }
+  .dropdown .c { color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; min-height:28px; }
+  .chip { display:inline-flex; align-items:center; gap:6px; background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:3px 6px 3px 10px; font-size:.88rem; }
+  .chip button { border:none; background:none; padding:0 4px; font-size:1rem; line-height:1; color:var(--muted); }
+  .empty { color:var(--muted); font-size:.9rem; }
+  .block { border:1px solid var(--line); border-radius:8px; padding:8px 10px; margin:8px 0; }
+  .block .meta { font-size:.8rem; color:var(--muted); }
+  .block .tr { font-style:italic; margin:4px 0; }
+  .block .tl { font-family: "Noto Sans", "DejaVu Sans", system-ui, sans-serif; line-height:1.9; }
+  .tl span { padding:1px 3px; border-radius:3px; }
+  .tl span.hit { background:var(--hit); color:#fff; }
+  .tl span.nb { background:var(--nb); color:#111; }
+  #occ-more { margin-top:8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Word co-occurrence <small class="ver">v__VERSION__</small></h1>
+  <p class="lead">Select one or more words in the centre. The left slots show the words found 1 to 5 positions before them, and the right slots the words 1 to 5 positions after them, counted across the whole text (sentence boundaries are not respected; texts are separate units). Click any word in a slot to list every place it occurs at that distance.</p>
+</header>
+
+<section>
+  <h2>1. Filters</h2>
+  <div class="filters">
+    <div class="fbox">
+      <div class="fhead"><strong>Genre</strong><span class="summary" id="genre-summary"></span></div>
+      <div class="fctl"><input type="search" id="genre-search" placeholder="Filter genres…"><button id="genre-all">All</button><button id="genre-none">None</button></div>
+      <div class="flist" id="genre-list"></div>
+    </div>
+    <div class="fbox">
+      <div class="fhead"><strong>Date</strong><span class="summary" id="date-summary"></span></div>
+      <div class="fctl"><input type="search" id="date-search" placeholder="Filter dates…"><button id="date-all">All</button><button id="date-none">None</button></div>
+      <div class="flist" id="date-list"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>2. Co-occurrence</h2>
+  <div class="grid">
+    <div class="side" id="left"></div>
+    <div class="center">
+      <div class="picker">
+        <input type="search" id="p-search" placeholder="Search a word or group to select…" autocomplete="off">
+        <div class="dropdown" id="p-dropdown"></div>
+      </div>
+      <div class="chips" id="p-chips"></div>
+      <div class="summary" id="p-summary"></div>
+      <div style="margin-top:8px"><button id="p-clear">Clear selection</button></div>
+    </div>
+    <div class="side" id="right"></div>
+  </div>
+</section>
+
+<section id="occ-section">
+  <h2>3. Attestations</h2>
+  <div class="note" id="occ-head">Click a word in one of the slots to see where it occurs at that distance.</div>
+  <div id="occ-list"></div>
+  <div id="occ-more"></div>
+</section>
+
+<footer class="ver">LEgyptian_Cooccurrence v__VERSION__</footer>
+
+<script>
+const DATA = __DATA__;
+const DEFAULT_GROUPS = __GROUPS__;
+</script>
+
+<script>
+/*CORE_START*/
+// Pure calculation (no DOM). Tested in Node.
+const MAXD = 5;
+// remap: Int32Array mapping each base vocabulary id to its canonical id (group id or itself)
+function makeRemap(V, groups) {
+  const remap = Int32Array.from({ length: V }, (_, i) => i);
+  for (const g of groups) for (const m of g.members) remap[m] = g.id;
+  return remap;
+}
+// Counts, for every canonical word at each distance before (L) and after (R) a pivot token.
+function computeCooc(texts, remap, pivotSet, textOk) {
+  const L = [], R = [];
+  for (let d = 0; d < MAXD; d++) { L.push(new Map()); R.push(new Map()); }
+  let pivotOcc = 0;
+  if (!pivotSet.size) return { pivotOcc, L, R };
+  for (const t of texts) {
+    if (!textOk(t)) continue;
+    const a = t.t, n = a.length;
+    for (let i = 0; i < n; i++) {
+      if (!pivotSet.has(remap[a[i]])) continue;
+      pivotOcc++;
+      for (let d = 1; d <= MAXD; d++) {
+        if (i - d >= 0) { const w = remap[a[i - d]], m = L[d - 1]; m.set(w, (m.get(w) || 0) + 1); }
+        if (i + d < n) { const w = remap[a[i + d]], m = R[d - 1]; m.set(w, (m.get(w) || 0) + 1); }
+      }
+    }
+  }
+  return { pivotOcc, L, R };
+}
+// Every place where word nb occurs at distance d before (side 'L') or after (side 'R') a pivot token.
+// Returns [textIndex, pivotPosition, neighbourPosition].
+function findOcc(texts, remap, pivotSet, side, d, nb, textOk, limit) {
+  const out = [];
+  for (let ti = 0; ti < texts.length; ti++) {
+    const t = texts[ti];
+    if (!textOk(t)) continue;
+    const a = t.t, n = a.length;
+    for (let i = 0; i < n; i++) {
+      if (!pivotSet.has(remap[a[i]])) continue;
+      const j = side === 'L' ? i - d : i + d;
+      if (j < 0 || j >= n) continue;
+      if (remap[a[j]] === nb) {
+        out.push([ti, i, j]);
+        if (out.length >= limit) return out;
+      }
+    }
+  }
+  return out;
+}
+// index of the sentence containing token position pos (sentence starts are sorted)
+function sentenceOf(starts, pos) {
+  let lo = 0, hi = starts.length - 1, ans = 0;
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1;
+    if (starts[mid] <= pos) { ans = mid; lo = mid + 1; } else hi = mid - 1;
+  }
+  return ans;
+}
+/*CORE_END*/
+</script>
+
+<script>
+// ---------- UI ----------
+const V = DATA.vocab.length;
+const COLL = new Intl.Collator('fr', { sensitivity: 'base', numeric: true });
+function norm(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').toLowerCase(); }
+function fmt(n) { return n.toLocaleString('en-US'); }
+
+// word groups (same format as the other site)
+let GROUPS = [], GROUP_BY_ID = new Map(), REMAP = Int32Array.from({ length: V }, (_, i) => i);
+let NEXT_GID = 0;
+const VOCAB_INDEX = new Map(DATA.vocab.map(([g, t], i) => [(g == null ? '' : g) + '\u0001' + t, i]));
+function rebuildGroups() {
+  GROUP_BY_ID = new Map(GROUPS.map(g => [g.id, g]));
+  REMAP = makeRemap(V, GROUPS);
+}
+function loadGroups(list) {
+  const messages = [], used = new Set();
+  GROUPS = [];
+  for (const grp of list) {
+    const ids = [];
+    for (const [g, tr] of grp.members || []) {
+      const i = VOCAB_INDEX.get((g == null ? '' : g) + '\u0001' + tr);
+      if (i === undefined) { messages.push(`not found: ${g ?? '—'} : ${tr}`); continue; }
+      if (used.has(i)) continue;
+      used.add(i); ids.push(i);
+    }
+    if (ids.length) GROUPS.push({ id: V + NEXT_GID++, name: grp.name || 'group', members: ids });
+  }
+  rebuildGroups();
+  return messages;
+}
+loadGroups(DEFAULT_GROUPS);
+
+function labelOf(w) {
+  if (w >= V) { const g = GROUP_BY_ID.get(w); return `${g ? g.name : '?'} [group]`; }
+  const [g, tr] = DATA.vocab[w]; return `${tr} : ${g ?? '—'}`;
+}
+function wordText(w) { return w >= V ? [GROUP_BY_ID.get(w)?.name ?? '', ''] : [DATA.vocab[w][1], DATA.vocab[w][0] ?? '']; }
+
+// corpus-wide frequency of each canonical word (all texts), for sorting the picker
+const CORPUS_TOTAL = new Map();
+for (const t of DATA.texts) for (const v of t.t) {
+  const c = REMAP[v];
+  CORPUS_TOTAL.set(c, (CORPUS_TOTAL.get(c) || 0) + 1);
+}
+
+// filters
+const genreSel = new Set(DATA.genres.map((_, i) => i));
+const dateSel = new Set(DATA.dates.map((_, i) => i));
+const textOk = t => genreSel.has(t.g) && dateSel.has(t.d);
+
+function buildFilter(cfg) {
+  const list = document.getElementById(cfg.list);
+  const q = norm(document.getElementById(cfg.search).value.trim());
+  list.innerHTML = '';
+  cfg.items.forEach((label, i) => {
+    if (q && !norm(label).includes(q)) return;
+    const lab = document.createElement('label');
+    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = cfg.sel.has(i);
+    cb.addEventListener('change', () => { cb.checked ? cfg.sel.add(i) : cfg.sel.delete(i); onFilter(); });
+    const n = document.createElement('span'); n.className = 'n'; n.textContent = `${fmt(cfg.counts[i])} texts`;
+    lab.append(cb, document.createTextNode(label), n);
+    list.appendChild(lab);
+  });
+  document.getElementById(cfg.summary).textContent = `${cfg.sel.size} of ${cfg.items.length} selected`;
+}
+const GENRE_COUNTS = DATA.genres.map(() => 0), DATE_COUNTS = DATA.dates.map(() => 0);
+for (const t of DATA.texts) { GENRE_COUNTS[t.g]++; DATE_COUNTS[t.d]++; }
+function renderFilters() {
+  buildFilter({ list: 'genre-list', search: 'genre-search', summary: 'genre-summary', items: DATA.genres, counts: GENRE_COUNTS, sel: genreSel });
+  buildFilter({ list: 'date-list', search: 'date-search', summary: 'date-summary', items: DATA.dates, counts: DATE_COUNTS, sel: dateSel });
+}
+function onFilter() { renderFilters(); refresh(); if (OCC.side) openOcc(OCC.side, OCC.d, OCC.nb); }
+document.getElementById('genre-search').addEventListener('input', renderFilters);
+document.getElementById('date-search').addEventListener('input', renderFilters);
+document.getElementById('genre-all').addEventListener('click', () => { DATA.genres.forEach((_, i) => genreSel.add(i)); onFilter(); });
+document.getElementById('genre-none').addEventListener('click', () => { genreSel.clear(); onFilter(); });
+document.getElementById('date-all').addEventListener('click', () => { DATA.dates.forEach((_, i) => dateSel.add(i)); onFilter(); });
+document.getElementById('date-none').addEventListener('click', () => { dateSel.clear(); onFilter(); });
+
+// pivot selection (several words or groups at once)
+let PIVOT = [];
+let OCC = { side: null, d: 0, nb: null, limit: 100 };
+function addPivot(w) {
+  if (!PIVOT.includes(w)) PIVOT.push(w);
+  document.getElementById('p-search').value = '';
+  refresh();
+  document.getElementById('p-search').focus();
+}
+function removePivot(w) { PIVOT = PIVOT.filter(x => x !== w); refresh(); }
+
+function renderPicker() {
+  const dd = document.getElementById('p-dropdown');
+  if (!dd.classList.contains('open')) return;
+  const q = norm(document.getElementById('p-search').value.trim());
+  const cands = [];
+  for (const [w, tot] of CORPUS_TOTAL) {
+    if (PIVOT.includes(w)) continue;
+    const [g, tr] = wordText(w);
+    if (q && !((g && norm(g).includes(q)) || norm(tr).includes(q))) continue;
+    cands.push([w, tot]);
+  }
+  cands.sort((a, b) => b[1] - a[1]);
+  dd.innerHTML = '';
+  cands.slice(0, 150).forEach(([w, tot]) => {
+    const row = document.createElement('div');
+    const a = document.createElement('span'); a.textContent = labelOf(w);
+    const b = document.createElement('span'); b.className = 'c'; b.textContent = fmt(tot) + ' tok.';
+    row.append(a, b);
+    row.addEventListener('mousedown', e => { e.preventDefault(); addPivot(w); });
+    dd.appendChild(row);
+  });
+  if (!cands.length) {
+    const e = document.createElement('div'); e.textContent = 'No matching words'; dd.appendChild(e);
+  }
+  if (cands.length > 150) {
+    const m = document.createElement('div'); m.className = 'c'; m.textContent = `${fmt(cands.length - 150)} more — type to narrow`;
+    dd.appendChild(m);
+  }
+}
+const pInput = document.getElementById('p-search');
+const pDrop = document.getElementById('p-dropdown');
+pInput.addEventListener('focus', () => { pDrop.classList.add('open'); renderPicker(); });
+pInput.addEventListener('input', () => { pDrop.classList.add('open'); renderPicker(); });
+pInput.addEventListener('blur', () => pDrop.classList.remove('open'));
+document.getElementById('p-clear').addEventListener('click', () => { PIVOT = []; OCC = { side: null }; refresh(); clearOcc(); });
+
+function renderChips() {
+  const box = document.getElementById('p-chips');
+  box.innerHTML = '';
+  if (!PIVOT.length) { const e = document.createElement('span'); e.className = 'empty'; e.textContent = 'No word selected.'; box.appendChild(e); return; }
+  PIVOT.forEach(w => {
+    const c = document.createElement('span'); c.className = 'chip';
+    c.appendChild(document.createTextNode(labelOf(w)));
+    const b = document.createElement('button'); b.textContent = '×'; b.title = 'Remove';
+    b.addEventListener('click', () => removePivot(w));
+    c.appendChild(b); box.appendChild(c);
+  });
+}
+
+// slots
+let CURRENT = null;
+function slotRows(map, side, d) {
+  const rows = [...map.entries()];
+  rows.sort((a, b) => b[1] - a[1] || COLL.compare(labelOf(a[0]), labelOf(b[0])));
+  return rows;
+}
+function fillSlot(container, side, d, map) {
+  const head = document.createElement('div'); head.className = 'slot-head';
+  const title = document.createElement('strong');
+  title.textContent = `${side === 'L' ? '−' : '+'}${d}`;
+  const info = document.createElement('span'); info.className = 'summary';
+  const total = [...map.values()].reduce((s, x) => s + x, 0);
+  info.textContent = PIVOT.length ? `${fmt(map.size)} words · ${fmt(total)} occ.` : '';
+  head.append(title, info);
+  const list = document.createElement('div'); list.className = 'slot-list';
+  if (!PIVOT.length) {
+    const e = document.createElement('div'); e.className = 'empty'; e.textContent = 'Select a word in the centre.'; list.appendChild(e);
+  } else {
+    for (const [w, c] of slotRows(map)) {
+      const row = document.createElement('div'); row.className = 'row';
+      const a = document.createElement('span'); a.textContent = labelOf(w);
+      const b = document.createElement('span'); b.className = 'c'; b.textContent = fmt(c);
+      row.append(a, b);
+      row.addEventListener('click', () => openOcc(side, d, w));
+      list.appendChild(row);
+    }
+    if (!map.size) { const e = document.createElement('div'); e.className = 'empty'; e.textContent = 'No words at this distance.'; list.appendChild(e); }
+  }
+  container.innerHTML = '';
+  container.append(head, list);
+}
+function refresh() {
+  const pivotSet = new Set(PIVOT);
+  const res = computeCooc(DATA.texts, REMAP, pivotSet, textOk);
+  CURRENT = res;
+  const left = document.getElementById('left'), right = document.getElementById('right');
+  left.innerHTML = ''; right.innerHTML = '';
+  // left: distance 5 at the top down to distance 1 next to the centre
+  for (let d = MAXD; d >= 1; d--) {
+    const slot = document.createElement('div'); slot.className = 'slot';
+    fillSlot(slot, 'L', d, res.L[d - 1]);
+    left.appendChild(slot);
+  }
+  for (let d = 1; d <= MAXD; d++) {
+    const slot = document.createElement('div'); slot.className = 'slot';
+    fillSlot(slot, 'R', d, res.R[d - 1]);
+    right.appendChild(slot);
+  }
+  renderChips();
+  renderPicker();
+  document.getElementById('p-summary').textContent = PIVOT.length
+    ? `${fmt(res.pivotOcc)} occurrences of the selected word(s) in the current filter`
+    : 'Choose words to start.';
+}
+
+// attestations
+function clearOcc() {
+  document.getElementById('occ-head').textContent = 'Click a word in one of the slots to see where it occurs at that distance.';
+  document.getElementById('occ-list').innerHTML = '';
+  document.getElementById('occ-more').innerHTML = '';
+}
+function renderContext(t, p, q) {
+  const starts = t.s;
+  const sp = sentenceOf(starts, p), sq = sentenceOf(starts, q);
+  const sentences = [...new Set([sp, sq])].sort((a, b) => a - b);
+  const frag = document.createDocumentFragment();
+  for (const s of sentences) {
+    const start = starts[s], end = s + 1 < starts.length ? starts[s + 1] : t.t.length;
+    const block = document.createElement('div'); block.className = 'block';
+    const meta = document.createElement('div'); meta.className = 'meta';
+    meta.textContent = `${t.n} · sentence ${s + 1}`;
+    const tr = document.createElement('div'); tr.className = 'tr';
+    tr.textContent = t.tr[s] || '';
+    const tl = document.createElement('div'); tl.className = 'tl';
+    for (let k = start; k < end; k++) {
+      const sp2 = document.createElement('span');
+      sp2.textContent = DATA.vocab[t.t[k]][1];
+      if (k === p) sp2.className = 'hit';
+      else if (k === q) sp2.className = 'nb';
+      tl.append(sp2, document.createTextNode(' '));
+    }
+    block.append(meta, tr, tl);
+    frag.appendChild(block);
+  }
+  return frag;
+}
+function openOcc(side, d, nb) {
+  OCC = { side, d, nb, limit: 100 };
+  const pivotSet = new Set(PIVOT);
+  const count = CURRENT && (side === 'L' ? CURRENT.L[d - 1] : CURRENT.R[d - 1]).get(nb) || 0;
+  const head = document.getElementById('occ-head');
+  head.textContent = `${labelOf(nb)} — ${fmt(count)} occurrence(s), ${d} position(s) ${side === 'L' ? 'before' : 'after'} ${PIVOT.map(labelOf).join(' / ')}`;
+  renderOccPage();
+}
+function renderOccPage() {
+  const { side, d, nb, limit } = OCC;
+  const pivotSet = new Set(PIVOT);
+  const hits = findOcc(DATA.texts, REMAP, pivotSet, side, d, nb, textOk, limit);
+  const list = document.getElementById('occ-list');
+  list.innerHTML = '';
+  for (const [ti, p, q] of hits) list.appendChild(renderContext(DATA.texts[ti], p, q));
+  const more = document.getElementById('occ-more');
+  more.innerHTML = '';
+  if (hits.length >= limit) {
+    const b = document.createElement('button'); b.textContent = `Show more (${fmt(limit)} shown)`;
+    b.addEventListener('click', () => { OCC.limit += 100; renderOccPage(); });
+    more.appendChild(b);
+  }
+}
+
+// initial render
+renderFilters();
+refresh();
+</script>
+</body>
+</html>
